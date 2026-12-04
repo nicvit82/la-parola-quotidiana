@@ -22,7 +22,7 @@ def lookup(ref):
     if not m or m[1] not in BOOKS: raise ValueError('Riferimento non supportato: '+ref)
     book=BOOKS[m[1]]; ch=int(m[2]); a=int(m[3]); b=int(m[4] or a)
     verses=archive()
-    aliases={'1JN':('1JN','1JO','1JON','1JOH','1JHN','1JOHN'), 'JHN':('JHN','JOH','JON','JO'), 'JAS':('JAS','JAM'), 'PHP':('PHP','PHI'), '1TH':('1TH','1THS'), '2TI':('2TI','2TIM'), '1PE':('1PE','1PET'), 'PHM':('PHM','PHILE')}
+    aliases={'MRK':('MRK','MAR','MARK','MR','MK','MC'), 'EZK':('EZK','EZE','EZEK','EZ'), '1JN':('1JN','1JO','1JON','1JOH','1JHN','1JOHN'), 'JHN':('JHN','JOH','JON','JO'), 'JAS':('JAS','JAM'), 'PHP':('PHP','PHI'), '1TH':('1TH','1THS'), '2TI':('2TI','2TIM'), '1PE':('1PE','1PET'), 'PHM':('PHM','PHILE')}
     for code in aliases.get(book,(book,)):
         if all((code,ch,v) in verses for v in range(a,b+1)):
             t=' '.join(verses[code,ch,v] for v in range(a,b+1)); break

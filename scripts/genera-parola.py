@@ -80,24 +80,29 @@ choices = (choices[start:] + choices[:start])[:24]
 prompt = ("""Scrivi in italiano un percorso quotidiano di lettura cristiana cattolica, originale e accogliente, anche per chi non conosce la Bibbia o non crede. Costruisci un filo narrativo unico, senza ripetere gli stessi concetti, con paragrafi brevi separati da due a capo. Non inventare citazioni, episodi o dettagli storici; non riprodurre testi biblici, non promettere guarigioni, non attribuire sofferenza psicologica a mancanza di fede, non colpevolizzare chi soffre. Non presentare il testo come omelia ufficiale. Distingui il racconto evangelico dall'interpretazione e dalle applicazioni di oggi. Spiega termini religiosi poco comuni quando compaiono. Parti sempre dall'esatto riferimento Vangelo fornito, senza confonderlo con altre letture; se un dettaglio è incerto omettilo. Evita formule vaghe, moralismi e conclusioni stereotipate. Usa il santo fornito e solo dettagli biografici sicuri. Scegli un versetto fra i candidati, coerente con il tema spirituale ma distinto dalle letture; fonda il commento sul suo testo fornito, senza inventare parole. Rispondi solo in JSON, con tutti questi campi stringa:
 liturgia_sintesi (35-55 parole: filo conduttore delle letture indicate, senza inventare dettagli), santo_intro (25-40 parole: invito a conoscere il santo), versetto_riferimento (uno dei candidati esattamente come scritto), titolo (breve, specifico al Vangelo), racconto (120-180 parole: racconta in parole proprie chi agisce, cosa accade e come si conclude il brano, senza presupporre che sia stato letto), contesto (120-180 parole: collega esplicitamente l'episodio appena raccontato al libro, al contesto storico e biblico; spiega solo elementi pertinenti), meditazione (200-300 parole: sviluppa il significato spirituale dell'episodio, collegando i gesti e le parole di Gesù alla fede cristiana), applicazione (180-250 parole: passa naturalmente alla vita di oggi con esempi concreti e realistici, senza giudicare il lettore), passo (50-80 parole: proponi un gesto semplice e praticabile oggi), versetto_parafrasi (una frase originale esplicitamente parafrasata), versetto_contesto (100-150 parole: chi parla, a chi, in quale circostanza se nota e cosa significa nel suo contesto), versetto_applicazione (100-150 parole: approfondisci il messaggio specifico e il collegamento al tema del giorno), santo_biografia (220-300 parole, narrativa), santo_curiosita (80-120 parole: fatto documentato o contesto storico sicuro, senza inventare aneddoti), santo_rubrica_titolo (scegli Una pagina di storia, Una scelta decisiva, La prova della fede oppure Una testimonianza), santo_rubrica (80-120 parole, senza ripetizioni), santo_insegnamento (80-120 parole), santo_passo (30-50 parole), santo_preghiera (40-60 parole), preghiera (50-80 parole, collegata al percorso). Le lunghezze sono indicative, non aggiungere riempitivi; punta a circa 1200-1700 parole complessive. Il testo evangelico eventualmente fornito è Riveduta 1927: usalo come base del racconto senza citarlo; se è indicata una porzione di versetto, non ampliare l’interpretazione oltre il riferimento liturgico. Non inventare fatti sul santo: se una curiosità è incerta, spiega il contesto storico generale. Dati: """ + json.dumps(data,ensure_ascii=False) + '\nRiferimenti candidati e testi: ' + json.dumps({r:valid[r]['versetto_testo'] for r in choices},ensure_ascii=False))
 import time
+required = 'liturgia_sintesi santo_intro titolo racconto contesto meditazione applicazione passo versetto_parafrasi versetto_contesto versetto_applicazione santo_biografia santo_curiosita santo_rubrica_titolo santo_rubrica santo_insegnamento santo_passo santo_preghiera preghiera versetto_riferimento'.split()
+schema = {'type':'OBJECT','properties':{k:{'type':'STRING'} for k in required},'required':required}
 for attempt in range(3):
     try:
-        response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','maxOutputTokens':10000}},timeout=(15,180))
-    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
-        if attempt == 2: raise SystemExit('Gemini non raggiungibile dopo tre tentativi')
-    else:
-        if response.ok: break
-        if response.status_code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
-            raise SystemExit(f'Gemini HTTP {response.status_code} (verificare chiave, modello e quota)')
-    print(f'Gemini: nuovo tentativo dopo errore temporaneo ({attempt+1}/3)', flush=True)
-    time.sleep(20 * (attempt+1))
+        response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,'maxOutputTokens':10000}},timeout=(15,180))
+        if not response.ok:
+            if response.status_code not in (408,429,500,502,503,504):
+                raise SystemExit(f'Gemini HTTP {response.status_code}')
+            response.raise_for_status()
+        result=response.json()
+        candidate=result.get('candidates',[{}])[0]
+        text=''.join(p.get('text','') for p in candidate.get('content',{}).get('parts',[]) if not p.get('thought'))
+        reflection=json.loads(text)
+        missing=[k for k in required if not isinstance(reflection.get(k),str) or not reflection[k].strip()]
+        if missing: raise ValueError('Campi mancanti: '+', '.join(missing))
+        if reflection['versetto_riferimento'] not in choices: raise ValueError('Riferimento fuori elenco')
+        break
+    except (requests.RequestException, ValueError, KeyError, IndexError, TypeError, AttributeError) as exc:
+        print(f'Gemini tentativo {attempt+1}/3: {type(exc).__name__}',flush=True)
+        if isinstance(exc,ValueError) and str(exc).startswith(('Campi mancanti:', 'Riferimento fuori elenco')): print(str(exc),flush=True)
+        if attempt==2: raise SystemExit('Generazione non riuscita dopo tre tentativi')
+        time.sleep(20*(attempt+1))
 
-result = response.json()
-parts = result.get('candidates',[{}])[0].get('content',{}).get('parts',[])
-text = ''.join(p.get('text','') for p in parts if not p.get('thought'))
-reflection = json.loads(text)
-if not all(isinstance(reflection.get(k),str) and reflection[k].strip() for k in ('liturgia_sintesi','santo_intro','titolo','racconto','contesto','meditazione','applicazione','passo','versetto_parafrasi','versetto_contesto','versetto_applicazione','santo_biografia','santo_curiosita','santo_rubrica_titolo','santo_rubrica','santo_insegnamento','santo_passo','santo_preghiera','preghiera')): raise SystemExit('Meditazione incompleta')
-if reflection.get('versetto_riferimento') not in choices: raise SystemExit('Riferimento del versetto fuori elenco')
 data['versetto_riferimento'] = reflection.pop('versetto_riferimento')
 data.update(valid[data['versetto_riferimento']])
 data['riflessione'] = reflection
