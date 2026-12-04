@@ -67,8 +67,19 @@ start = day.date().toordinal() % len(choices)
 choices = (choices[start:] + choices[:start])[:24]
 
 prompt = ('Scrivi in italiano una meditazione cattolica originale, calda, concreta, comprensibile anche a chi è lontano dalla fede. Non inventare citazioni, non riprodurre testi biblici, non promettere guarigioni, non attribuire ansia, depressione o sofferenza psicologica a mancanza di fede, non colpevolizzare chi soffre, non presentare il testo come omelia ufficiale. Usa solo il santo e i riferimenti forniti; se incerto sulla biografia evita dettagli non sicuri. Scegli un versetto autonomo fra i riferimenti candidati: deve essere coerente con un tema spirituale del Vangelo, ma non essere la lettura liturgica stessa. Non scegliere riferimenti fuori elenco. Se nessuno è perfettamente coerente, scegli quello più utile per una meditazione distinta. Rispondi solo in JSON con questi campi stringa: versetto_riferimento (uno dei candidati esattamente come scritto), titolo (breve), contesto (80 parole sul Vangelo), meditazione (250 parole), applicazione (60 parole), versetto_parafrasi (una frase originale esplicitamente parafrasata), versetto_contesto (80 parole), versetto_applicazione (80 parole), santo_biografia (120 parole), santo_insegnamento (60 parole), preghiera (50 parole). Dati: '+json.dumps(data,ensure_ascii=False)+'\nRiferimenti candidati: '+json.dumps(choices,ensure_ascii=False))
-response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','maxOutputTokens':4096}},timeout=90)
-if not response.ok: raise SystemExit(f'Gemini HTTP {response.status_code} (verificare chiave, modello e quota)')
+import time
+for attempt in range(3):
+    try:
+        response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','maxOutputTokens':4096}},timeout=(15,180))
+    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+        if attempt == 2: raise SystemExit('Gemini non raggiungibile dopo tre tentativi')
+    else:
+        if response.ok: break
+        if response.status_code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
+            raise SystemExit(f'Gemini HTTP {response.status_code} (verificare chiave, modello e quota)')
+    print(f'Gemini: nuovo tentativo dopo errore temporaneo ({attempt+1}/3)', flush=True)
+    time.sleep(20 * (attempt+1))
+
 result = response.json()
 parts = result.get('candidates',[{}])[0].get('content',{}).get('parts',[])
 text = ''.join(p.get('text','') for p in parts if not p.get('thought'))
