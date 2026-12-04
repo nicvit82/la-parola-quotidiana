@@ -43,6 +43,13 @@ jobs:
             git commit -m 'Aggiornamento automatico della Parola quotidiana'
             git push origin main
           fi
+      - name: Pubblica su Firebase
+        if: github.event_name == 'schedule' || inputs.pubblica
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: parola-quotidiana
+          channelId: live
       - name: Risultati del test
         uses: actions/upload-artifact@v4
         with:
