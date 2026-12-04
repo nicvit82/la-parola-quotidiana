@@ -81,10 +81,24 @@ prompt = ("""Scrivi in italiano un percorso quotidiano di lettura cristiana catt
 liturgia_sintesi (35-55 parole: filo conduttore delle letture indicate, senza inventare dettagli), santo_intro (25-40 parole: invito a conoscere il santo), versetto_riferimento (uno dei candidati esattamente come scritto), titolo (breve, specifico al Vangelo), racconto (120-180 parole: racconta in parole proprie chi agisce, cosa accade e come si conclude il brano, senza presupporre che sia stato letto), contesto (120-180 parole: collega esplicitamente l'episodio appena raccontato al libro, al contesto storico e biblico; spiega solo elementi pertinenti), meditazione (200-300 parole: sviluppa il significato spirituale dell'episodio, collegando i gesti e le parole di Gesù alla fede cristiana), applicazione (180-250 parole: passa naturalmente alla vita di oggi con esempi concreti e realistici, senza giudicare il lettore), passo (50-80 parole: proponi un gesto semplice e praticabile oggi), versetto_parafrasi (una frase originale esplicitamente parafrasata), versetto_contesto (100-150 parole: chi parla, a chi, in quale circostanza se nota e cosa significa nel suo contesto), versetto_applicazione (100-150 parole: approfondisci il messaggio specifico e il collegamento al tema del giorno), santo_biografia (220-300 parole, narrativa), santo_curiosita (80-120 parole: fatto documentato o contesto storico sicuro, senza inventare aneddoti), santo_rubrica_titolo (scegli Una pagina di storia, Una scelta decisiva, La prova della fede oppure Una testimonianza), santo_rubrica (80-120 parole, senza ripetizioni), santo_insegnamento (80-120 parole), santo_passo (30-50 parole), santo_preghiera (40-60 parole), preghiera (50-80 parole, collegata al percorso). Le lunghezze sono indicative, non aggiungere riempitivi; punta a circa 1200-1700 parole complessive. Il testo evangelico eventualmente fornito è Riveduta 1927: usalo come base del racconto senza citarlo; se è indicata una porzione di versetto, non ampliare l’interpretazione oltre il riferimento liturgico. Non inventare fatti sul santo: se una curiosità è incerta, spiega il contesto storico generale. Dati: """ + json.dumps(data,ensure_ascii=False) + '\nRiferimenti candidati e testi: ' + json.dumps({r:valid[r]['versetto_testo'] for r in choices},ensure_ascii=False))
 import time
 required = 'liturgia_sintesi santo_intro titolo racconto contesto meditazione applicazione passo versetto_parafrasi versetto_contesto versetto_applicazione santo_biografia santo_curiosita santo_rubrica_titolo santo_rubrica santo_insegnamento santo_passo santo_preghiera preghiera versetto_riferimento'.split()
-schema = {'type':'OBJECT','properties':{k:{'type':'STRING'} for k in required},'required':required}
+# The model may select only verified references. If that still fails, the
+# program fixes a verified reference before requesting an entirely new reflection.
 for attempt in range(3):
+    fixed_ref = choices[0] if attempt else None
+    active_choices = [fixed_ref] if fixed_ref else choices
+    active_required = [k for k in required if not (fixed_ref and k == 'versetto_riferimento')]
+    schema = {'type':'OBJECT','properties':{k:{'type':'STRING'} for k in active_required},'required':active_required}
+    active_prompt = prompt
+    if fixed_ref:
+        active_prompt = prompt.rsplit('\nRiferimenti candidati e testi: ',1)[0]
+        active_prompt = active_prompt.replace('Scegli un versetto fra i candidati, coerente con il tema spirituale ma distinto dalle letture; fonda il commento sul suo testo fornito, senza inventare parole.', 'Il versetto è già scelto dal programma: sviluppa il commento esclusivamente sul testo fornito, senza inventare parole. Collega il suo messaggio al Vangelo solo se il legame è naturale.')
+        active_prompt = active_prompt.replace('versetto_riferimento (uno dei candidati esattamente come scritto), ', '')
+        active_prompt += '\nVersetto obbligatorio (non restituire il campo versetto_riferimento): ' + json.dumps({fixed_ref:valid[fixed_ref]['versetto_testo']},ensure_ascii=False)
+        print('Recupero con versetto verificato:', fixed_ref, flush=True)
+    else:
+        schema['properties']['versetto_riferimento']['enum'] = active_choices
     try:
-        response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,'maxOutputTokens':10000}},timeout=(15,180))
+        response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':active_prompt}]}],'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,'maxOutputTokens':10000}},timeout=(15,180))
         if not response.ok:
             if response.status_code not in (408,429,500,502,503,504):
                 raise SystemExit(f'Gemini HTTP {response.status_code}')
@@ -93,9 +107,15 @@ for attempt in range(3):
         candidate=result.get('candidates',[{}])[0]
         text=''.join(p.get('text','') for p in candidate.get('content',{}).get('parts',[]) if not p.get('thought'))
         reflection=json.loads(text)
-        missing=[k for k in required if not isinstance(reflection.get(k),str) or not reflection[k].strip()]
+        missing=[k for k in active_required if not isinstance(reflection.get(k),str) or not reflection[k].strip()]
         if missing: raise ValueError('Campi mancanti: '+', '.join(missing))
-        if reflection['versetto_riferimento'] not in choices: raise ValueError('Riferimento fuori elenco')
+        if fixed_ref:
+            # Never relabel a response that explicitly claims a different verse.
+            if 'versetto_riferimento' in reflection and reflection['versetto_riferimento'] != fixed_ref:
+                raise ValueError('Riferimento fuori elenco')
+            reflection['versetto_riferimento'] = fixed_ref
+        elif reflection['versetto_riferimento'] not in active_choices:
+            raise ValueError('Riferimento fuori elenco')
         break
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError, AttributeError) as exc:
         print(f'Gemini tentativo {attempt+1}/3: {type(exc).__name__}',flush=True)
