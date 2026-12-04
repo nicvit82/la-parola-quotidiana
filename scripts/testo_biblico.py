@@ -10,7 +10,7 @@ def archive():
         for name in z.namelist():
             if not name.lower().endswith(('.txt','.vpl')): continue
             for line in z.read(name).decode('utf-8-sig',errors='strict').splitlines():
-                m=re.match(r'^\s*([1-3]?[A-Za-z]{2,3})\s+(\d+):(\d+)\s+(.+)$',line)
+                m=re.match(r'^\s*([1-3]?[A-Za-z]{2,8})\s+(\d+):(\d+)\s+(.+)$',line)
                 if m: verses[(m[1].upper(),int(m[2]),int(m[3]))]=m[4].strip()
     if len(verses)<25000: raise ValueError('Formato archivio Riveduta non riconosciuto')
     return verses
@@ -21,5 +21,11 @@ def lookup(ref):
     m=re.fullmatch(r'(\S+) (\d+),(\d+)(?:-(\d+))?',ref)
     if not m or m[1] not in BOOKS: raise ValueError('Riferimento non supportato: '+ref)
     book=BOOKS[m[1]]; ch=int(m[2]); a=int(m[3]); b=int(m[4] or a)
-    verses=archive(); t=' '.join(verses[book,ch,v] for v in range(a,b+1))
+    verses=archive()
+    aliases={'1JN':('1JN','1JO','1JON','1JOH','1JHN','1JOHN'), 'JHN':('JHN','JOH','JON','JO'), 'JAS':('JAS','JAM'), 'PHP':('PHP','PHI'), '1TH':('1TH','1THS'), '2TI':('2TI','2TIM'), '1PE':('1PE','1PET'), 'PHM':('PHM','PHILE')}
+    for code in aliases.get(book,(book,)):
+        if all((code,ch,v) in verses for v in range(a,b+1)):
+            t=' '.join(verses[code,ch,v] for v in range(a,b+1)); break
+    else:
+        raise KeyError(ref)
     return {'versetto_testo':t,'versetto_traduzione':'Riveduta 1927','versetto_url':f'https://ebible.org/ita1927/{book}{ch:02}.htm'}
