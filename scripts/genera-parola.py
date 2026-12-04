@@ -28,28 +28,15 @@ def page(path):
 lit, url = page('liturgia-del-giorno')
 saint, saint_url = page('santo-del-giorno')
 labels = {'prima lettura':'Prima lettura','salmo responsoriale':'Salmo','seconda lettura':'Seconda lettura','vangelo':'Vangelo'}
-readings = {}
-headings = lit.find_all(re.compile('^h[1-6]$'))
-for h in headings:
-    label = labels.get(h.get_text(' ',strip=True).lower())
-    if not label or label in readings: continue
-    nodes = []
-    for e in h.next_elements:
-        if getattr(e,'name',None) in ('h1','h2'): break
-        if getattr(e,'name',None) == 'a' and 'bibbiaedu.it' in e.get('href',''):
-            nodes.append(e.get_text(' ',strip=True))
-        elif label == 'Salmo' and isinstance(e,str):
-            m = re.search(r'\b(?:Dal\s+)?Sal\s+\d+(?:\s*\(\d+\))?',e,re.I)
-            if m: nodes.append(m.group())
-    if nodes:
-        readings[label] = nodes[0] if label == 'Salmo' else ''.join(nodes).strip()
+from riferimenti import extract_readings
+readings = extract_readings(lit)
 if not all(readings.get(k) for k in ('Prima lettura','Salmo','Vangelo')):
     raise SystemExit('Riferimenti liturgici incompleti: verificare struttura CEI')
 name = saint.title.get_text(' ',strip=True).split(':',1)[-1].split(' - sito ufficiale')[0].strip()
 if not name or len(name)>200: raise SystemExit('Nome del santo non confermato')
 key = os.environ.get('GEMINI_API_KEY')
 if not key: raise SystemExit('Secret GEMINI_API_KEY assente')
-data = {'schema_version': 4, 'data':day.date().isoformat(),'letture':readings,'santo':name,'fonte':url,'fonte_santo':saint_url}
+data = {'schema_version': 5, 'data':day.date().isoformat(),'letture':readings,'santo':name,'fonte':url,'fonte_santo':saint_url}
 # Fixed reference rotation; no invented quotations.
 refs = ['Sal 119,105','Rm 12,2','Pr 3,5-6','Mt 6,34','Fil 4,6-7','Is 41,10','Gv 15,9','1Cor 13,4-7','Mi 6,8','Gc 1,19','Lc 10,41-42','Ef 4,32','Sal 23,1-4','2Cor 5,17','Gen 12,1-3','Dt 6,4-5','Eb 11,1','1Pt 5,7','Col 3,12-15','Qo 3,1-8','Sap 7,7-10','Sir 2,1-6','Tb 4,15-16','At 2,42','Ap 21,4','Os 6,6','Am 5,24','Gio 2,3','Rut 1,16','Es 3,7-8','Gb 19,25','Ger 29,11','Ez 36,26','Mc 10,45','1Gv 4,19','Gal 5,22-23','1Ts 5,16-18','2Tm 1,7','Tt 3,4-5','Fm 1,16','Gd 1,20-21']
 refs += ['2Cor 5,7','Sal 46,2','Sal 34,19','Sal 51,12','Sal 121,1-2','Sal 130,5','Pr 4,23','Pr 15,1','Pr 16,9','Pr 17,17','Pr 19,11','Is 40,31','Is 43,1-2','Is 55,8-9','Lam 3,22-23','Sof 3,17','Mt 5,9','Mt 11,28-30','Mt 7,12','Mt 25,40','Mc 9,24','Lc 6,36','Lc 12,32','Gv 8,12','Gv 14,27','Gv 16,33','Rm 5,3-5','Rm 8,38-39','Rm 12,12','Rm 15,13','1Cor 10,13','2Cor 12,9','Ef 2,10','Ef 4,2','Fil 2,3-4','Col 3,23','1Ts 5,11','Eb 4,16','Eb 10,24','Gc 1,5','Gc 2,17','1Pt 3,15','1Gv 3,18','1Gv 4,7','Ap 3,20']

@@ -10,7 +10,7 @@ for offset in range(3):
     if p.exists():
         try:
             d = json.loads(p.read_text(encoding='utf-8'))
-            if d.get('schema_version') != 4 or d['data'] != giorno or not d['letture']['Vangelo'] or not d['riflessione']['meditazione'] or not d.get('versetto_testo') or not d.get('versetto_traduzione'):
+            if d.get('schema_version') != 5 or d['data'] != giorno or not d['letture']['Vangelo'] or not d['riflessione']['meditazione'] or not d.get('versetto_testo') or not d.get('versetto_traduzione'):
                 raise ValueError('Contenuto incompleto')
             print('Gia disponibile:', giorno, flush=True)
             continue

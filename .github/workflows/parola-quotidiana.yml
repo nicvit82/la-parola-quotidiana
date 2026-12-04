@@ -23,8 +23,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python -m pip install beautifulsoup4==4.13.4 requests==2.32.5
@@ -48,11 +48,11 @@ jobs:
         with:
           name: giornate-parola
           path: anteprima/data/
-      - name: Prepara il sito senza modificare le pagine originali
+      - name: Prepara il sito definitivo e conserva anteprima
         if: github.event_name == 'schedule' || inputs.pubblica
         run: |
           mkdir -p /tmp/parola-pages
-          cp index.html intro-la-parola-quotidiana.html /tmp/parola-pages/
+          cp -r anteprima/. /tmp/parola-pages/
           cp -r anteprima /tmp/parola-pages/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'schedule' || inputs.pubblica
