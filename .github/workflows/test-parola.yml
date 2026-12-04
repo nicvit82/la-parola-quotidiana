@@ -1,0 +1,80 @@
+name: Test Parola quotidiana
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Installa strumenti
+        run: python -m pip install 'beautifulsoup4==4.13.4' 'requests==2.32.5'
+      - name: Verifica CEI e Gemini (nessuna pubblicazione)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, re, json, requests
+          from bs4 import BeautifulSoup
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          day = datetime.now(ZoneInfo('Europe/Rome'))
+          base = 'https://www.chiesacattolica.it/'
+          date = day.strftime('%Y%m%d')
+          months = 'gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()
+          expected = f'{day.day} {months[day.month-1]} {day.year}'
+          def page(path):
+              url = base + path + '/?data-liturgia=' + date
+              r = requests.get(url, timeout=30)
+              r.raise_for_status()
+              s = BeautifulSoup(r.text, 'html.parser')
+              title = s.title.get_text(' ',strip=True) if s.title else ''
+              normalized = re.sub(r'\b0([1-9])\b', r'\1', title.lower())
+              if expected not in normalized:
+                  raise SystemExit('Data CEI non confermata nel titolo')
+              return s, url
+          lit, url = page('liturgia-del-giorno')
+          saint, saint_url = page('santo-del-giorno')
+          labels = {'prima lettura':'Prima lettura','salmo responsoriale':'Salmo','seconda lettura':'Seconda lettura','vangelo':'Vangelo'}
+          readings = {}
+          headings = lit.find_all(re.compile('^h[1-6]$'))
+          for h in headings:
+              label = labels.get(h.get_text(' ',strip=True).lower())
+              if not label or label in readings: continue
+              nodes = []
+              for e in h.next_elements:
+                  if getattr(e,'name',None) in ('h1','h2'): break
+                  if getattr(e,'name',None) == 'a' and 'bibbiaedu.it' in e.get('href',''):
+                      nodes.append(e.get_text(' ',strip=True))
+                  elif label == 'Salmo' and isinstance(e,str):
+                      m = re.search(r'\b(?:Dal\s+)?Sal\s+\d+(?:\s*\(\d+\))?',e,re.I)
+                      if m: nodes.append(m.group())
+              if nodes: readings[label] = nodes[0]
+          if not all(readings.get(k) for k in ('Prima lettura','Salmo','Vangelo')):
+              raise SystemExit('Riferimenti liturgici incompleti: verificare struttura CEI')
+          name = saint.title.get_text(' ',strip=True).split(':',1)[-1].split(' - sito ufficiale')[0].strip()
+          if not name or len(name)>200: raise SystemExit('Nome del santo non confermato')
+          key = os.environ.get('GEMINI_API_KEY')
+          if not key: raise SystemExit('Secret GEMINI_API_KEY assente')
+          data = {'data':day.date().isoformat(),'letture':readings,'santo':name,'fonte':url,'fonte_santo':saint_url}
+          prompt = ('Scrivi in italiano una breve meditazione cattolica originale sul Vangelo indicato, una applicazione concreta e una preghiera. Non inventare citazioni, non riprodurre testi biblici, non dichiarare guarigioni garantite. Rispondi solo in JSON con campi meditazione, applicazione, preghiera, tutti stringhe. Dati: '+json.dumps(data,ensure_ascii=False))
+          response = requests.post('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseMimeType':'application/json','maxOutputTokens':2048}},timeout=90)
+          if not response.ok: raise SystemExit(f'Gemini HTTP {response.status_code} (verificare chiave, modello e quota)')
+          result = response.json()
+          parts = result.get('candidates',[{}])[0].get('content',{}).get('parts',[])
+          text = ''.join(p.get('text','') for p in parts if not p.get('thought'))
+          reflection = json.loads(text)
+          if not all(isinstance(reflection.get(k),str) and reflection[k].strip() for k in ('meditazione','applicazione','preghiera')): raise SystemExit('Meditazione incompleta')
+          data['riflessione'] = reflection
+          with open('test-giornata.json','w',encoding='utf-8') as f: json.dump(data,f,ensure_ascii=False,indent=2)
+          print('CEI e Gemini: test riuscito. Nessuna pubblicazione effettuata.')
+          print(json.dumps({k:v for k,v in data.items() if k!='riflessione'},ensure_ascii=False,indent=2))
+          PY
+      - name: Salva risultato di prova
+        uses: actions/upload-artifact@v4
+        with:
+          name: giornata-test
+          path: test-giornata.json
+          retention-days: 3
+          
