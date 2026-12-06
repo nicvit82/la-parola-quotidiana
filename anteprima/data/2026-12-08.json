@@ -80,7 +80,13 @@
   "vangelo_traduzione": "Riveduta 1927",
   "vangelo_parziale": false,
   "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/1/",
-  "santo_immagine": null,
+  "santo_immagine": {
+    "url": "data/images/33b1dc05689b0a8dfdb5.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Imaculada_-_Murillo.jpg",
+    "licenza": "Public domain",
+    "autore": "Bartolomé Esteban Murillo",
+    "licenza_url": ""
+  },
   "vangelo_immagine": null,
   "versetto_riferimento": "Ger 29,11",
   "versetto_testo": "Poiché io so i pensieri che medito per voi, dice l’Eterno: pensieri di pace e non di male, per darvi un avvenire e una speranza.",

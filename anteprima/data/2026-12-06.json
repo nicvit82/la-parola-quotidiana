@@ -55,7 +55,13 @@
   "vangelo_traduzione": "Riveduta 1927",
   "vangelo_parziale": false,
   "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Mc/1/",
-  "santo_immagine": null,
+  "santo_immagine": {
+    "url": "data/images/e91f862419a7f157fe7f.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Icon_Sinai_13th_century.jpg",
+    "licenza": "Public domain",
+    "autore": "Unknown author Unknown author",
+    "licenza_url": ""
+  },
   "vangelo_immagine": null,
   "versetto_riferimento": "Fil 4,6-7",
   "versetto_testo": "Il Signore è vicino. Non siate con ansietà solleciti di cosa alcuna; ma in ogni cosa siano le vostre richieste rese note a Dio in preghiera e supplicazione con azioni di grazie. E la pace di Dio che sopravanza ogni intelligenza, guarderà i vostri cuori e i vostri pensieri in Cristo Gesù.",

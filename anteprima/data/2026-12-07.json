@@ -64,7 +64,13 @@
   "vangelo_traduzione": "Riveduta 1927",
   "vangelo_parziale": false,
   "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/5/",
-  "santo_immagine": null,
+  "santo_immagine": {
+    "url": "data/images/b252b02a1c25a0687c60.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Claude_Vignon_-_Saint_Ambrose_-_68.43_-_Minneapolis_Institute_of_Arts.jpg",
+    "licenza": "Public domain",
+    "autore": "Claude Vignon",
+    "licenza_url": ""
+  },
   "vangelo_immagine": null,
   "versetto_riferimento": "Eb 4,16",
   "versetto_testo": "Accostiamoci dunque con piena fiducia al trono della grazia, affinché otteniamo misericordia e troviamo grazia per esser soccorsi al momento opportuno.",
