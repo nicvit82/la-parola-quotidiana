@@ -3,6 +3,7 @@ import requests
 import re
 import hashlib
 from pathlib import Path
+from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 
 H = {
@@ -11,6 +12,11 @@ H = {
 
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 WIKI = 'https://it.wikipedia.org/w/api.php'
+
+ALLOWED_HOSTS = {
+    'upload.wikimedia.org',
+    'thumb.wikimedia.org'
+}
 
 
 def api(url, **params):
@@ -26,6 +32,16 @@ def api(url, **params):
     )
     r.raise_for_status()
     return r.json()['query']['pages']
+
+
+def valid_url(url):
+    parsed = urlparse(url)
+    return (
+        parsed.scheme == 'https'
+        and parsed.hostname in ALLOWED_HOSTS
+        and not parsed.username
+        and not parsed.password
+    )
 
 
 def asset(filename, width=640):
@@ -44,25 +60,12 @@ def asset(filename, width=640):
         ).values()))
 
         if not p.get('imageinfo'):
-            print(
-                'DEBUG File non trovato:',
-                filename,
-                flush=True
-            )
+            print('File non trovato:', filename, flush=True)
             return None
 
         i = p['imageinfo'][0]
         m = i.get('extmetadata', {})
         lic = m.get('LicenseShortName', {}).get('value', '')
-
-        print(
-            'DEBUG Wikimedia:',
-            filename,
-            repr(lic),
-            'Restrictions:',
-            repr(m.get('Restrictions')),
-            flush=True
-        )
 
         if not re.fullmatch(
             r'(Public domain|Public Domain Mark(?: 1\.0)?|PDM|CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.0)',
@@ -72,21 +75,18 @@ def asset(filename, width=640):
             print('Licenza non accettata:', lic, flush=True)
             return None
 
-        restrictions = m.get('Restrictions', {}).get('value', '')
-
-        if restrictions:
-            print(
-                'Restrizioni presenti:',
-                restrictions,
-                flush=True
-            )
+        if m.get('Restrictions', {}).get('value'):
+            print('Restrizioni presenti:', filename, flush=True)
             return None
 
         url = i.get('thumburl') or i['url']
         source = i['descriptionurl']
 
-        if not url.startswith('https://upload.wikimedia.org/'):
-            print('URL immagine non valido:', url, flush=True)
+        if not valid_url(url):
+            url = i.get('url', '')
+
+        if not valid_url(url):
+            print('URL non valido:', url, flush=True)
             return None
 
         if not source.startswith('https://commons.wikimedia.org/'):
@@ -100,15 +100,14 @@ def asset(filename, width=640):
         }.get(i.get('mime'))
 
         if not ext:
-            print(
-                'Formato non supportato:',
-                i.get('mime'),
-                flush=True
-            )
+            print('Formato non supportato:', filename, flush=True)
             return None
 
+        parsed = urlparse(url)
+        clean_url = parsed._replace(query='', fragment='').geturl()
+
         path = Path('anteprima/data/images') / (
-            hashlib.sha256(url.encode()).hexdigest()[:20]
+            hashlib.sha256(clean_url.encode()).hexdigest()[:20]
             + '.' + ext
         )
 
@@ -120,16 +119,15 @@ def asset(filename, width=640):
             )
             r.raise_for_status()
 
+            if not valid_url(r.url):
+                return None
+
             if not r.headers.get('Content-Type', '').startswith('image/'):
                 print('Risposta non valida:', url, flush=True)
                 return None
 
             if not 100 < len(r.content) < 3000000:
-                print(
-                    'Dimensione immagine non valida:',
-                    len(r.content),
-                    flush=True
-                )
+                print('Dimensione non valida:', len(r.content), flush=True)
                 return None
 
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -143,11 +141,7 @@ def asset(filename, width=640):
             'html.parser'
         ).get_text(' ', strip=True)
 
-        print(
-            'Immagine recuperata:',
-            filename,
-            flush=True
-        )
+        print('Immagine recuperata:', filename, flush=True)
 
         return {
             'url': 'data/images/' + path.name,
@@ -179,12 +173,56 @@ def asset(filename, width=640):
 
 
 def clean_name(name):
+    name = name.replace('’', "'")
+
     return re.sub(
-        r'^(?:San|Santa|Santo|Beato|Beata)\s+|^Sant[’\']',
+        r"^(?:San|Santa|Santo|Beato|Beata)\s+|^Sant'",
         '',
         name.split(',')[0].strip(),
         flags=re.I
     ).strip()
+
+
+ALIASES = {
+    'nicola': 'San Nicola di Bari',
+    'nicola di bari': 'San Nicola di Bari',
+    'nicola di myra': 'San Nicola di Bari',
+    'ambrogio': "Sant'Ambrogio",
+    'ambrogio di milano': "Sant'Ambrogio",
+    'immacolata concezione della beata vergine maria':
+        'Immacolata Concezione'
+}
+
+
+CURATED = {
+    'giovanni damasceno': [
+        'SanGiovanniDamasceno.jpg'
+    ],
+    'nicola': [
+        'St Nicholas Icon Sinai 13th century.jpg',
+        'Icon with Saint Nicholas.jpg'
+    ],
+    'nicola di bari': [
+        'St Nicholas Icon Sinai 13th century.jpg',
+        'Icon with Saint Nicholas.jpg'
+    ],
+    'nicola di myra': [
+        'St Nicholas Icon Sinai 13th century.jpg'
+    ],
+    'ambrogio': [
+        'Claude Vignon - Saint Ambrose - 68.43 - Minneapolis Institute of Arts.jpg'
+    ],
+    'immacolata concezione della beata vergine maria': [
+        'Imaculada - Murillo.jpg'
+    ],
+    'immacolata concezione': [
+        'Imaculada - Murillo.jpg'
+    ]
+}
+
+
+def normalized_name(name):
+    return clean_name(name).casefold()
 
 
 def wiki_portrait(candidate, expected):
@@ -205,16 +243,23 @@ def wiki_portrait(candidate, expected):
         title = p.get('title', '')
         filename = p.get('pageimage')
 
-        print(
-            'DEBUG Wikipedia:',
-            candidate,
-            'Titolo:', title,
-            'Descrizione:', desc,
-            'File:', filename,
-            flush=True
-        )
+        expected_name = normalized_name(expected)
+        actual_name = normalized_name(title)
 
-        if expected.casefold() not in title.casefold():
+        allowed_names = {
+            expected_name,
+            normalized_name(
+                ALIASES.get(expected_name, expected)
+            )
+        }
+
+        if actual_name not in allowed_names:
+            return None
+
+        if re.search(
+            r'disambiguazione|prenome|cantante|cantautore|edificio|stadio',
+            desc
+        ):
             return None
 
         if filename and re.search(
@@ -244,55 +289,25 @@ def portrait(name):
     title = clean_name(name)
     normalized = title.casefold()
 
-    curated = {
-        'giovanni damasceno': [
-            'SanGiovanniDamasceno.jpg'
-        ],
-        'nicola': [
-            'St Nicholas Icon Sinai 13th century.jpg',
-            'Icon with Saint Nicholas.jpg'
-        ],
-        'nicola di bari': [
-            'St Nicholas Icon Sinai 13th century.jpg',
-            'Icon with Saint Nicholas.jpg'
-        ],
-        'nicola di myra': [
-            'St Nicholas Icon Sinai 13th century.jpg',
-            'Icon with Saint Nicholas.jpg'
-        ]
-    }
+    print('Ricerca santo:', name, flush=True)
 
-    print(
-        'Ricerca santo:',
-        name,
-        'Nome normalizzato:',
-        normalized,
-        flush=True
-    )
-
-    for filename in curated.get(normalized, []):
+    for filename in CURATED.get(normalized, []):
         found = asset(filename, 320)
+
         if found:
             return found
 
-    aliases = {
-        'nicola': 'Nicola di Bari',
-        'nicola di myra': 'Nicola di Bari',
-        'ambrogio': 'Ambrogio di Milano',
-        'immacolata concezione della beata vergine maria':
-            'Immacolata Concezione'
-    }
-
-    canonical = aliases.get(normalized, title)
+    canonical = ALIASES.get(normalized, title)
 
     candidates = [
         canonical,
-        title,
-        name.split(',')[0].strip()
+        name.split(',')[0].strip().replace('’', "'"),
+        title
     ]
 
     for candidate in dict.fromkeys(candidates):
         found = wiki_portrait(candidate, canonical)
+
         if found:
             return found
 
@@ -351,4 +366,4 @@ def gospel_image(ref):
         )
 
     return None
-                
+    
