@@ -29,7 +29,13 @@
   "vangelo_traduzione": "Riveduta 1927",
   "vangelo_parziale": false,
   "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Mt/11/",
-  "santo_immagine": null,
+  "santo_immagine": {
+    "url": "data/images/d4dace5da34c4c9d477e.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Juan-Diego.jpg",
+    "licenza": "Public domain",
+    "autore": "Miguel Cabrera",
+    "licenza_url": ""
+  },
   "vangelo_immagine": null,
   "versetto_riferimento": "1Pt 5,7",
   "versetto_testo": "gettando su lui ogni vostra sollecitudine, perch’Egli ha cura di voi.",

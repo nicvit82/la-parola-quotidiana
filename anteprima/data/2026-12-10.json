@@ -39,7 +39,13 @@
   "vangelo_traduzione": "Riveduta 1927",
   "vangelo_parziale": false,
   "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Mt/11/",
-  "santo_immagine": null,
+  "santo_immagine": {
+    "url": "data/images/2b788705938ba8af0e57.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Madonna_di_Loreto.jpg",
+    "licenza": "CC BY 4.0",
+    "autore": "Parsifall",
+    "licenza_url": "https://creativecommons.org/licenses/by/4.0"
+  },
   "vangelo_immagine": null,
   "versetto_riferimento": "2Cor 5,7",
   "versetto_testo": "(poiché camminiamo per fede e non per visione);",
