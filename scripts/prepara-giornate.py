@@ -3,10 +3,14 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from immagine_santo import portrait
-import subprocess, sys, json
+import subprocess
+import sys
+import json
+import time
 
 oggi = datetime.now(ZoneInfo('Europe/Rome')).date()
 failed = []
+ready = []
 
 def immagine_valida(image):
     if not isinstance(image, dict):
@@ -23,7 +27,37 @@ def immagine_valida(image):
     path = Path('anteprima') / url
     return path.is_file() and path.stat().st_size > 100
 
-for offset in range(3):
+
+def contenuto_valido(d, giorno):
+    try:
+        return (
+            d.get('schema_version') == 8
+            and d['data'] == giorno
+            and all(
+                d['letture'].get(k)
+                for k in (
+                    'Prima lettura', 'Salmo', 'Vangelo'
+                )
+            )
+            and all(
+                d['riflessione'].get(k)
+                for k in (
+                    'racconto', 'contesto',
+                    'meditazione', 'applicazione', 'passo'
+                )
+            )
+            and d.get('versetto_testo')
+            and d.get('versetto_traduzione')
+        )
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return False
+
+
+# Priorita a oggi e ai prossimi due giorni.
+# Successivamente recupera i sette giorni precedenti.
+offsets = [0, 1, 2] + list(range(-1, -8, -1))
+
+for offset in offsets:
     giorno = (oggi + timedelta(days=offset)).isoformat()
     p = Path('anteprima/data') / (giorno + '.json')
 
@@ -31,20 +65,7 @@ for offset in range(3):
         try:
             d = json.loads(p.read_text(encoding='utf-8'))
 
-            if (
-                d.get('schema_version') != 8
-                or d['data'] != giorno
-                or not d['letture']['Vangelo']
-                or not all(
-                    d['riflessione'].get(k)
-                    for k in (
-                        'racconto', 'contesto',
-                        'meditazione', 'applicazione', 'passo'
-                    )
-                )
-                or not d.get('versetto_testo')
-                or not d.get('versetto_traduzione')
-            ):
+            if not contenuto_valido(d, giorno):
                 raise ValueError('Contenuto incompleto')
 
             if not immagine_valida(d.get('santo_immagine')):
@@ -61,31 +82,72 @@ for offset in range(3):
                             encoding='utf-8'
                         )
                         print('Immagine aggiornata:', giorno, flush=True)
-                    else:
-                        print('Immagine non trovata:', giorno, flush=True)
 
                 except Exception as exc:
-                    print('Errore recupero immagine:', str(exc), flush=True)
+                    print('Errore immagine:', str(exc), flush=True)
 
             print('Gia disponibile:', giorno, flush=True)
+            ready.append(giorno)
             continue
 
-        except (ValueError, KeyError, TypeError):
+        except (ValueError, KeyError, TypeError, OSError):
             pass
 
-    result = subprocess.run([
-        sys.executable,
-        'scripts/genera-parola.py',
-        giorno,
-        '--force'
-    ])
+    success = False
 
-    if result.returncode:
-        print('Generazione non riuscita:', giorno, flush=True)
-        failed.append(giorno)
-    else:
+    for attempt in range(2):
+        print(
+            f'Generazione {giorno}: tentativo {attempt + 1}/2',
+            flush=True
+        )
+
+        try:
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    'scripts/genera-parola.py',
+                    giorno,
+                    '--force'
+                ],
+                timeout=420
+            )
+
+            if result.returncode == 0 and p.exists():
+                d = json.loads(p.read_text(encoding='utf-8'))
+
+                if contenuto_valido(d, giorno):
+                    success = True
+                    break
+
+        except (
+            subprocess.TimeoutExpired,
+            OSError,
+            ValueError
+        ) as exc:
+            print('Errore:', str(exc), flush=True)
+
+        if attempt == 0:
+            time.sleep(15)
+
+    if success:
+        ready.append(giorno)
         print('Giornata pronta:', giorno, flush=True)
+    else:
+        failed.append(giorno)
+        print(
+            f'::warning::Generazione non riuscita: {giorno}',
+            flush=True
+        )
+
+print('Giornate disponibili:', ', '.join(ready), flush=True)
 
 if failed:
-    sys.exit("Giornate mancanti: " + ", ".join(failed))
-    
+    print(
+        '::warning::Giornate mancanti: ' + ', '.join(failed),
+        flush=True
+    )
+
+if not ready:
+    sys.exit('Nessuna giornata valida disponibile')
+
+print('Preparazione completata', flush=True)
