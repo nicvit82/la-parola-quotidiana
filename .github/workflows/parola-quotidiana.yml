@@ -1,38 +1,50 @@
+
 name: Parola quotidiana automatica
+
 on:
   workflow_dispatch:
     inputs:
       pubblica:
-        description: 'Pubblica su Pages (solo dopo aver configurato GitHub Actions come Source)'
+        description: 'Pubblica su Firebase e GitHub Pages'
         type: boolean
         default: false
+
   schedule:
     - cron: '15 4 * * *'
       timezone: Europe/Rome
     - cron: '45 6 * * *'
       timezone: Europe/Rome
+
 concurrency:
   group: parola-quotidiana
   cancel-in-progress: false
+
 permissions: {}
+
 jobs:
   genera:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
+
     permissions:
       contents: write
+
     steps:
       - uses: actions/checkout@v5
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+
       - run: python -m pip install beautifulsoup4==4.13.4 requests==2.32.5
-      - name: Prepara oggi e due giorni successivi
+
+      - name: Prepara giornate e recupera archivio
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python scripts/prepara-giornate.py
+
       - name: Salva archivio
         if: github.event_name == 'schedule' || inputs.pubblica
         run: |
@@ -43,6 +55,7 @@ jobs:
             git commit -m 'Aggiornamento automatico della Parola quotidiana'
             git push origin main
           fi
+
       - name: Pubblica su Firebase
         if: github.event_name == 'schedule' || inputs.pubblica
         uses: FirebaseExtended/action-hosting-deploy@v0
@@ -50,31 +63,39 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           projectId: parola-quotidiana
           channelId: live
+
       - name: Risultati del test
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: giornate-parola
           path: anteprima/data/
+
       - name: Prepara il sito definitivo e conserva anteprima
         if: github.event_name == 'schedule' || inputs.pubblica
         run: |
           mkdir -p /tmp/parola-pages
           cp -r anteprima/. /tmp/parola-pages/
           cp -r anteprima /tmp/parola-pages/
+
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'schedule' || inputs.pubblica
         with:
           path: /tmp/parola-pages
+
   pubblica:
     if: github.event_name == 'schedule' || inputs.pubblica
     needs: genera
     runs-on: ubuntu-latest
+
     permissions:
       pages: write
       id-token: write
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Pubblica
         id: deployment
