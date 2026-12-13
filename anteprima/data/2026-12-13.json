@@ -1,0 +1,116 @@
+{
+  "schema_version": 8,
+  "data": "2026-12-13",
+  "letture": {
+    "Prima lettura": "Is 61,1-2.10-11",
+    "Salmo": "Lc 1,46-54",
+    "Seconda lettura": "1Ts 5,16-24",
+    "Vangelo": "Gv 1,6-8.19-28"
+  },
+  "santo": "Santa Lucia, vergine e martire",
+  "fonte": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261213",
+  "fonte_santo": "https://www.chiesacattolica.it/santo-del-giorno/?data-liturgia=20261213",
+  "vangelo_versetti": [
+    {
+      "capitolo": 1,
+      "versetto": 6,
+      "testo": "Vi fu un uomo mandato da Dio, il cui nome era Giovanni."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 7,
+      "testo": "Egli venne come testimone per render testimonianza alla luce, affinché tutti credessero per mezzo di lui."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 8,
+      "testo": "Egli stesso non era la luce, ma venne per render testimonianza alla luce."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 19,
+      "testo": "E questa è la testimonianza di Giovanni, quando i Giudei mandarono da Gerusalemme de’ sacerdoti e dei leviti per domandargli: Tu chi sei?"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 20,
+      "testo": "Ed egli lo confessò e non lo negò; lo confessò dicendo: Io non sono il Cristo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 21,
+      "testo": "Ed essi gli domandarono: Che dunque? Sei Elia? Ed egli rispose: Non lo sono. Sei tu il profeta? Ed egli rispose: No."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 22,
+      "testo": "Essi dunque gli dissero: Chi sei? affinché diamo una risposta a coloro che ci hanno mandato. Che dici tu di te stesso?"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 23,
+      "testo": "Egli disse: Io son la voce d’uno che grida nel deserto: Addirizzate la via del Signore, come ha detto il profeta Isaia."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 24,
+      "testo": "Or quelli ch’erano stati mandati a lui erano de’ Farisei:"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 25,
+      "testo": "e gli domandarono: Perché dunque battezzi se tu non sei il Cristo, né Elia, né il profeta?"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 26,
+      "testo": "Giovanni rispose loro, dicendo: Io battezzo con acqua; nel mezzo di voi è presente uno che voi non conoscete,"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 27,
+      "testo": "colui che viene dietro a me, al quale io non son degno di sciogliere il legaccio de’ calzari."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 28,
+      "testo": "Queste cose avvennero in Betania al di là del Giordano, dove Giovanni stava battezzando."
+    }
+  ],
+  "vangelo_traduzione": "Riveduta 1927",
+  "vangelo_parziale": false,
+  "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/1/",
+  "santo_immagine": {
+    "url": "data/images/d02aabc22ac5eb858cc1.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Santa_Lucia,_Jacopo_Palma_il_Giovane,_Chiesa_dei_SS._Geremia_e_Lucia,_Venezia.jpg",
+    "licenza": "Public domain",
+    "autore": "Palma il Giovane",
+    "licenza_url": ""
+  },
+  "vangelo_immagine": null,
+  "versetto_riferimento": "Fil 2,3-4",
+  "versetto_testo": "non facendo nulla per spirito di parte o per vanagloria, ma ciascun di voi, con umiltà, stimando altrui da più di se stesso, avendo ciascun di voi riguardo non alle cose proprie, ma anche a quelle degli altri.",
+  "versetto_traduzione": "Riveduta 1927",
+  "versetto_url": "https://ebible.org/ita1927/PHP02.htm",
+  "riflessione": {
+    "liturgia_sintesi": "Le letture annunciano la venuta del Salvatore come compimento delle promesse divine. Giovanni Battista emerge come testimone umile, voce che prepara la via. Il cuore del messaggio è la gioia per la presenza imminente della luce, che richiede conversione, discernimento e una testimonianza autentica, libera da ogni protagonismo personale.",
+    "santo_intro": "Oggi la Chiesa ricorda Santa Lucia, martire della luce. Scoprire la sua figura significa accogliere un invito al coraggio della coerenza cristiana e alla testimonianza luminosa del Vangelo in ogni circostanza della nostra vita quotidiana.",
+    "titolo": "La voce che indica la Luce",
+    "racconto": "Giovanni Battista opera lungo il fiume Giordano, battezzando chiunque si accosti con spirito di pentimento. La sua notorietà attira l'attenzione delle autorità religiose di Gerusalemme, che inviano sacerdoti e leviti per interrogarlo sulla sua identità. Davanti alla loro curiosità, Giovanni risponde con estrema chiarezza, negando di essere il Messia atteso, né Elia o il profeta preannunciato. Quando gli chiedono conto di chi sia realmente, egli si definisce semplicemente una voce: una voce che grida nel deserto, con l'unico compito di raddrizzare la strada al Signore. Non cerca gloria per sé, ma indica con umiltà la presenza di Colui che viene, il cui valore è talmente superiore da renderlo indegno persino di slegargli i calzari. Mentre i farisei continuano a indagare le sue credenziali, lui ribadisce la natura del suo battesimo di acqua, contrapponendolo alla venuta imminente del Signore, che vive già in mezzo a loro, pur essendo ancora sconosciuto ai più.",
+    "contesto": "Il brano tratto dal Vangelo di Giovanni si colloca nell'incipit dell'opera, dove l'evangelista introduce il Battista come il primo testimone ufficiale della divinità di Gesù. In un periodo di intensa attesa escatologica, segnato da numerose correnti profetiche e messianiche, la figura di Giovanni emerge come spartiacque. I sacerdoti e i leviti rappresentano l'istituzione religiosa ufficiale, preoccupata di inquadrare correttamente il fenomeno del battesimo entro le maglie delle Scritture. Giovanni si distacca da ogni ambizione di potere o di ruolo, rifacendosi alla profezia di Isaia sulla voce che prepara il deserto. Il deserto, qui, non è solo un luogo geografico, ma lo spazio dell'incontro puro con Dio, privo delle mediazioni e delle sicurezze umane. La sua missione è funzionale all'incontro con Gesù: una volta che la Luce sarà manifesta, la voce dovrà tacere per lasciare che la Parola parli direttamente ai cuori. Il battesimo di acqua con cui battezza prepara la purificazione che solo il Messia potrà compiere.",
+    "meditazione": "La missione di Giovanni Battista ci insegna il valore spirituale del decentramento. In un mondo che spinge costantemente all'autoaffermazione e alla ricerca di visibilità, la sua scelta di definirsi 'voce' è rivoluzionaria. La voce esiste solo per trasmettere un messaggio; una volta arrivato il destinatario del messaggio, essa scompare. Questa è la dinamica profonda della fede cristiana: non siamo chiamati a essere protagonisti, ma strumenti, specchi che riflettono la luce di un altro. Giovanni riconosce il Messia in mezzo al popolo, anche se invisibile agli occhi dei sapienti e dei potenti. La sua umiltà è la chiave che gli permette di vedere ciò che agli altri sfugge. La testimonianza, dunque, non nasce da un'imposizione di dottrine, ma dalla consapevolezza di aver incontrato una Presenza reale che trasforma l'esistenza. Dire 'io non sono' è la condizione necessaria per poter accogliere il 'Tu' di Dio. La fede vive di questa sottrazione: più spazio si fa al Signore, più la nostra umanità diventa trasparente alla Sua grazia. Il deserto di cui parla il Battista è il luogo in cui facciamo silenzio dentro noi stessi per poter udire il cammino del Signore che viene. Quando smettiamo di cercare conferme sul nostro conto, scopriamo che la vera identità non si ottiene con il consenso altrui, ma nell'essere radicalmente orientati verso il Cristo. La fede non è un possesso intellettuale, ma una relazione che si incarna, una via da raddrizzare ogni giorno attraverso il discernimento e la fiducia, lasciando che Lui sia il solo centro della nostra vita.",
+    "applicazione": "Seguire l'esempio del Battista significa imparare a riconoscere la presenza del Signore nelle pieghe della nostra quotidianità, anche quando non appare evidente. Spesso ci affanniamo a cercare gratificazioni o validazioni esterne, temendo che la nostra identità svanisca se non viene riconosciuta dagli altri. L'atteggiamento di Giovanni ci invita a ritrovare il gusto del nascondimento. Possiamo essere 'voce' nel lavoro, in famiglia o tra gli amici, non parlando di noi stessi, ma indicando con i nostri gesti di gentilezza, di ascolto e di perdono che il Signore è vicino. Non occorre essere persone eccezionali o ricoprire ruoli di prestigio: basta essere persone che, pur tra le difficoltà, mantengono uno sguardo orientato verso ciò che è essenziale. Quando un collega è in crisi, quando un familiare ha bisogno di comprensione, quando dobbiamo decidere tra l'interesse personale e quello comune, la nostra testimonianza consiste nel creare spazio per l'altro. Essere testimoni significa allora essere ponti, non ostacoli. Significa offrire il proprio tempo senza aspettarsi sempre un ritorno, consapevoli che il nostro valore non deriva da ciò che produciamo o da ciò che gli altri pensano di noi, ma dalla certezza che siamo amati. In questo modo, il nostro quotidiano diventa una strada raddrizzata, un cammino dove il Signore può passare. Si tratta di un esercizio di libertà: liberarsi dal peso del giudizio altrui per concentrarsi sul servizio semplice, costante e gioioso verso chiunque incontriamo nel nostro cammino.",
+    "passo": "Oggi, in una conversazione, prova a prestare ascolto pieno all'altro senza interrompere e senza voler imporre il tuo punto di vista. Cerca di comprendere sinceramente il suo bisogno, agendo come una 'voce' che accoglie e raddrizza il cammino verso un confronto costruttivo, senza cercare di apparire superiore o aver ragione a ogni costo.",
+    "versetto_parafrasi": "Il cristiano è chiamato a non cercare il proprio prestigio personale, ma a vivere con umiltà, ponendo sempre il bene dell'altro al di sopra del proprio tornaconto.",
+    "versetto_contesto": "Il brano di Fil 2,3-4 appartiene alla lettera di San Paolo ai Filippesi, un testo intriso di gioia e di profonda analisi comunitaria. Paolo scrive ai cristiani di Filippi invitandoli a una vita che rifletta i sentimenti di Cristo. In una società, quella antica, ossessionata dalla gerarchia e dall'onore, l'invito a non agire per spirito di parte o vanagloria suona come un capovolgimento dei valori mondani. Il contesto è quello di una comunità che sta crescendo, ma che deve guardarsi dalle insidie dell'orgoglio e delle divisioni interne. Paolo li esorta a considerare gli altri superiori a se stessi, non per una forma di mortificazione, ma come espressione di una carità che sa uscire da sé per curarsi delle necessità del prossimo. È un richiamo alla cura reciproca e alla fraternità concreta.",
+    "versetto_applicazione": "La connessione con il tema del giorno è chiara: come Giovanni Battista sceglie di non appropriarsi della sua missione, così il cristiano è invitato a vivere le proprie relazioni con uno stile di umiltà. La testimonianza autentica non è un'esibizione, ma un gesto di carità che distoglie l'attenzione da noi stessi per portarla verso Dio e verso i fratelli. Mettere gli altri prima di sé, come suggerito dal versetto, è il modo moderno di 'raddrizzare la via'. Significa togliere le pietre dell'egoismo che impediscono a Dio di farsi strada nella vita del nostro prossimo. Quando viviamo con questa disposizione, smettiamo di essere un intralcio e diventiamo collaboratori della Sua presenza nel mondo.",
+    "santo_biografia": "Santa Lucia, figura venerata fin dall'antichità, è un simbolo potente di coerenza e fedeltà al Vangelo. Vissuta a Siracusa, probabilmente all'inizio del IV secolo, la sua storia è avvolta nel mistero del tempo, ma la tradizione la ricorda come una giovane donna che, avendo consacrato la sua vita a Dio, scelse di non cedere alle pressioni sociali e personali che volevano indirizzare il suo destino contro la sua volontà. In un contesto segnato da persecuzioni contro i cristiani, Lucia scelse di vendere i propri averi per donarli ai poveri, interpretando in modo radicale la chiamata alla carità. Questa scelta, oltre a scatenare il risentimento di chi pretendeva di disporre di lei, la portò a subire un processo davanti al governatore locale. Nonostante le minacce di tortura e la pressione per farle abiurare la fede, Lucia rimase ferma nella sua decisione, dichiarando che il suo corpo era tempio dello Spirito Santo e che la sua lealtà apparteneva soltanto a Cristo. La sua tenacia, vissuta in una condizione di estrema vulnerabilità, è diventata nei secoli un richiamo alla dignità della scelta individuale davanti all'oppressione. Il martirio di Lucia non è raccontato come una sconfitta, ma come la vittoria definitiva della luce sulle tenebre della violenza e dell'arroganza. Il suo nome stesso, Lucia, che deriva dal latino 'lux', evoca immediatamente la missione di essere portatori di chiarore in un mondo spesso offuscato dall'odio. La sua testimonianza ha attraversato le generazioni, diventando un modello di luce interiore che non si lascia spegnere dalle circostanze esterne, incoraggiando ogni credente a mantenere accesa la propria lampada di fede e di speranza, specialmente nei momenti più bui e complessi della vita.",
+    "santo_curiosita": "La devozione verso Santa Lucia si è diffusa rapidamente in tutta la cristianità, superando i confini siciliani. È interessante notare come il suo culto sia giunto persino in Scandinavia, dove la festa del 13 dicembre è profondamente sentita. Storicamente, la data coincideva con il solstizio d'inverno nel calendario giuliano, il momento dell'anno in cui le ore di luce iniziano a crescere. Questo legame tra il nome della santa e il ritorno della luce naturale ha favorito l'integrazione di tradizioni popolari, rendendo la sua figura un simbolo universale di speranza che scaccia l'oscurità del rigido inverno boreale.",
+    "santo_rubrica_titolo": "Una scelta decisiva",
+    "santo_rubrica": "La scelta di Lucia di donare i propri beni ai poveri rappresenta il cuore del suo cammino spirituale. Non si è trattato di un atto di filantropia generica, ma di una decisione lucida di liberarsi di ogni sicurezza materiale per poter appartenere interamente al Signore. In un mondo che misura il valore di una persona in base a ciò che possiede, Lucia dimostra che la libertà nasce quando impariamo a staccarci da ciò che accumuliamo. La sua vita è la prova che la testimonianza più alta non si manifesta con grandi discorsi, ma attraverso la coerenza di gesti che mettono l'altro al primo posto.",
+    "santo_insegnamento": "Santa Lucia ci insegna che la fede non è un rifugio privato, ma una forza luminosa che ci spinge a guardare oltre l'apparenza. Il suo esempio ci sfida a chiedere: dove sto mettendo la mia sicurezza? Cosa sto tenendo stretto che mi impedisce di essere dono per gli altri? La santa ci ricorda che, anche quando ci sentiamo soli o incompresi, la nostra fedeltà a Dio è una luce che brilla per chiunque ci circonda. Essere cristiani oggi significa avere il coraggio di essere portatori di questa luce, testimoniando la verità con dolcezza, senza mai cedere alla logica dell'odio.",
+    "santo_passo": "Oggi, compi un gesto di rinuncia inaspettato: dona a qualcuno del tempo o qualcosa che ti sta a cuore, senza farlo sapere a nessuno. Coltiva il silenzio interiore per permettere alla luce di Dio di rischiarare le tue decisioni quotidiane.",
+    "santo_preghiera": "Signore, per intercessione di Santa Lucia, fa' che la nostra vita sia una testimonianza luminosa del tuo amore. Aiutaci a liberarci da ogni attaccamento che oscura il cuore, affinché possiamo camminare con rettitudine e coraggio, portando la luce della tua speranza a chiunque incontriamo nel nostro cammino oggi.",
+    "preghiera": "Signore, ti ringrazio per la testimonianza di Giovanni e per il coraggio di Santa Lucia. Insegnami a non cercare il mio interesse, ma a fare spazio alla tua presenza nella mia vita. Donami la forza di essere, nel mio piccolo, un segno della tua luce, capace di indicare la via ai fratelli con umiltà e verità. Amen."
+  }
+}
