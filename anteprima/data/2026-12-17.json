@@ -1,0 +1,135 @@
+{
+  "schema_version": 8,
+  "data": "2026-12-17",
+  "letture": {
+    "Prima lettura": "Gen 49,2.8-10",
+    "Salmo": "Dal Sal 71 (72)",
+    "Vangelo": "Mt 1,1-17"
+  },
+  "santo": "San Giovanni de Matha, sacerdote",
+  "fonte": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261217",
+  "fonte_santo": "https://www.chiesacattolica.it/santo-del-giorno/?data-liturgia=20261217",
+  "vangelo_versetti": [
+    {
+      "capitolo": 1,
+      "versetto": 1,
+      "testo": "Genealogia di Gesù Cristo figliuolo di Davide, figliuolo d’Abramo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 2,
+      "testo": "Abramo generò Isacco; Isacco generò Giacobbe; Giacobbe generò Giuda e i suoi fratelli;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 3,
+      "testo": "Giuda generò Fares e Zara da Tamar; Fares generò Esrom; Esrom generò Aram;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 4,
+      "testo": "Aram generò Aminadab; Aminadab generò Naasson; Naasson generò Salmon;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 5,
+      "testo": "Salmon generò Booz da Rahab; Booz generò Obed da Ruth; Obed generò Iesse,"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 6,
+      "testo": "e Iesse generò Davide, il re. E Davide generò Salomone da quella ch’era stata moglie d’Uria;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 7,
+      "testo": "Salomone generò Roboamo; Roboamo generò Abia; Abia generò Asa;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 8,
+      "testo": "Asa generò Giosafat; Giosafat generò Ioram; Ioram generò Uzzia;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 9,
+      "testo": "Uzzia generò Ioatam; Ioatam generò Achaz; Achaz generò Ezechia;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 10,
+      "testo": "Ezechia generò Manasse; Manasse generò Amon; Amon generò Giosia;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 11,
+      "testo": "Giosia generò Ieconia e i suoi fratelli al tempo della deportazione in Babilonia."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 12,
+      "testo": "E dopo la deportazione in Babilonia, Ieconia generò Salatiel; Salatiel generò Zorobabel;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 13,
+      "testo": "Zorobabel generò Abiud; Abiud generò Eliachim; Eliachim generò Azor;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 14,
+      "testo": "Azor generò Sadoc; Sadoc generò Achim; Achim generò Eliud;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 15,
+      "testo": "Eliud generò Eleazaro; Eleazaro generò Mattan; Mattan generò Giacobbe;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 16,
+      "testo": "Giacobbe generò Giuseppe, il marito di Maria, dalla quale nacque Gesù, che è chiamato Cristo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 17,
+      "testo": "Così da Abramo fino a Davide sono in tutto quattordici generazioni; e da Davide fino alla deportazione in Babilonia, quattordici generazioni; e dalla deportazione in Babilonia fino a Cristo, quattordici generazioni."
+    }
+  ],
+  "vangelo_traduzione": "Riveduta 1927",
+  "vangelo_parziale": false,
+  "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Mt/1/",
+  "santo_immagine": {
+    "url": "data/images/08f7031873c00388c7a4.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jean_de_Matha_Ordre_de_la_Sainte_Trinit%C3%A9.jpg",
+    "licenza": "Public domain",
+    "autore": "Unknown XIXe",
+    "licenza_url": ""
+  },
+  "vangelo_immagine": null,
+  "versetto_riferimento": "2Cor 12,9",
+  "versetto_testo": "ed egli mi ha detto: La mia grazia ti basta, perché la mia potenza si dimostra perfetta nella debolezza. Perciò molto volentieri mi glorierò piuttosto delle mie debolezze, onde la potenza di Cristo riposi su me.",
+  "versetto_traduzione": "Riveduta 1927",
+  "versetto_url": "https://ebible.org/ita1927/2CO12.htm",
+  "riflessione": {
+    "liturgia_sintesi": "La liturgia odierna, nel tempo che prepara al Natale, ci invita a contemplare la fedeltà di Dio nella storia umana. Attraverso l'elenco delle generazioni che portano a Gesù, riconosciamo come ogni evento, anche il più oscuro o complesso, sia inserito in un disegno provvidenziale di salvezza che raggiunge ogni uomo.",
+    "santo_intro": "Incontriamo San Giovanni de Matha, fondatore dell'Ordine della Santissima Trinità. La sua vita, interamente dedicata alla liberazione dei prigionieri, ci offre un esempio luminoso di come la fede in Dio si trasformi in carità concreta verso i fratelli più sofferenti.",
+    "titolo": "Le radici umane del Messia",
+    "racconto": "Il testo presenta l'elenco dei progenitori di Gesù, tracciando la linea di discendenza che parte da Abramo e arriva fino a Giuseppe. Questa narrazione non è un semplice elenco di nomi, ma un mosaico di esistenze diverse: re illustri, figure umili e persone segnate da vicende personali difficili. Il brano attraversa la storia di Israele, suddividendola in tre blocchi di quattordici generazioni ciascuno. Si parte dalla promessa fatta ad Abramo, passando per il regno di Davide, fino a toccare il momento drammatico dell'esilio babilonese, vissuto come una rottura. Infine, la genealogia approda a Giuseppe, marito di Maria. È da lei che nasce Gesù, colui che è definito Cristo, ovvero l'unto dal Signore. La conclusione sottolinea una simmetria precisa, mostrando come Dio operi all'interno della storia umana, guidando i passi dei padri affinché, nel tempo stabilito, si giunga al compimento della promessa nel bambino di Betlemme, inserendo così il mistero della salvezza nel tempo della storia concreta.",
+    "contesto": "Questo brano apre il Vangelo secondo Matteo. Nel mondo biblico, la genealogia serviva a stabilire l'identità e l'appartenenza di una persona. Per il lettore dell'epoca, collegare Gesù ad Abramo e Davide significava affermare chiaramente che egli è il Messia atteso, colui che realizza le profezie veterotestamentarie. La menzione di figure femminili, spesso non comuni in tali elenchi, e di re che hanno vissuto momenti di infedeltà, indica che Dio non sceglie solo chi è perfetto, ma integra ogni frammento della storia umana. Il riferimento alla deportazione a Babilonia ricorda il periodo in cui il popolo perse il tempio e la terra, trovandosi lontano da casa. L'evangelista, citando questo momento, suggerisce che Gesù è colui che viene a ricondurre l'umanità a una nuova speranza, superando gli esili interiori ed esteriori, diventando il nuovo punto di riferimento che dà senso a tutta la successione dei padri e dei re menzionati.",
+    "meditazione": "Leggere la genealogia di Gesù significa guardare alla propria storia con gli occhi di Dio. Spesso immaginiamo la fede come un percorso rettilineo, privo di ombre o contraddizioni, ma questo elenco di nomi ci rivela una realtà molto più profonda. Nel sangue di Cristo scorre la storia di un popolo intero, fatta di gloria e di cadute, di fedeltà eroiche e di debolezze umane. Dio non ha atteso un'umanità purificata per incarnarsi, ma si è inserito in questo groviglio di vite, facendolo suo. Ogni nome che leggiamo è una tessera di un mosaico che, pur sembrando caotico, è tenuto insieme dal filo invisibile della fedeltà divina. La meditazione su questo testo ci spinge a riconoscere la presenza di Dio non solo nei momenti di luce, ma proprio lì dove la nostra storia personale sembra essersi interrotta o aver smarrito la direzione, proprio come accadde al popolo nell'esilio di Babilonia. Gesù, diventando parte di questa discendenza, santifica l'intera condizione umana. Egli entra in un mondo segnato dal tempo e dai limiti, per dimostrare che nessuna esperienza è estranea al suo amore. Credere non significa negare le difficoltà o le ombre del passato, ma rileggerle alla luce della presenza di colui che ha scelto di nascere tra noi. La genealogia è quindi un invito a non aver paura della nostra fragilità, poiché essa è il luogo privilegiato dove Dio sceglie di manifestarsi, trasformando la discendenza umana in una porta spalancata verso la speranza e la salvezza per chiunque si affidi a lui.",
+    "applicazione": "Cosa significa oggi questa lista di nomi? Spesso ci sentiamo responsabili solo dei nostri successi, ma la Bibbia ci insegna che siamo parte di un racconto più grande. Pensiamo alla nostra famiglia, alle persone che ci hanno preceduto, ai loro sacrifici e anche alle loro ferite. Riconoscere le proprie radici non significa restarne prigionieri, ma comprenderne il valore. Ad esempio, potremmo ritrovare la pazienza di un nonno che ha vissuto anni di privazioni, o la determinazione di una madre che ha saputo rialzarsi dopo una delusione. Invece di guardare alla nostra giornata con ansia o frustrazione per ciò che non riusciamo a controllare, potremmo provare a vedere i problemi attuali come un tassello in un cammino più lungo. Quando ci sentiamo smarriti in un ambiente di lavoro competitivo o in una relazione difficile, ricordiamo che il Messia è passato attraverso le turbolenze della storia umana. Accogliere questa verità ci aiuta a non giudicare il prossimo con severità, sapendo che ciascuno porta con sé una storia complessa, un 'albero genealogico' interiore fatto di lotte e speranze. Possiamo scegliere di essere portatori di pace, cercando di ricucire strappi familiari o sociali, sapendo che ogni gesto di riconciliazione partecipa a quella catena di bene che, partendo da lontano, arriva fino a noi. Non siamo atomi isolati, ma anelli di una catena che Dio benedice ogni giorno.",
+    "passo": "Oggi prova a dedicare un momento di silenzio per ricordare una persona che ti ha preceduto e che ti ha trasmesso qualcosa di buono, magari un valore o un insegnamento semplice. Ringrazia Dio per questa eredità ricevuta e cerca di agire, nelle tue incombenze quotidiane, con la stessa cura e dedizione.",
+    "versetto_parafrasi": "Il Signore è fedele e sostiene ogni nostra debolezza con la sua forza, dandoci la capacità di affrontare le difficoltà senza mai lasciarci soli.",
+    "versetto_contesto": "Il versetto 2Cor 12,9 fa parte di una lettera in cui l'apostolo Paolo confida alla comunità di Corinto la sua esperienza di fragilità. Egli parla di una 'spina nella carne', una prova di cui ha chiesto la liberazione, ma a cui il Signore risponde che la grazia è sufficiente. In un contesto dove spesso si cercava la forza o il prestigio, Paolo ribalta la logica umana: è proprio nel limite che la potenza divina trova lo spazio per manifestarsi pienamente. È un richiamo a non cercare l'autosufficienza, ma a confidare che la presenza di Dio si attua nel limite stesso della condizione umana.",
+    "versetto_applicazione": "Questa parola si collega perfettamente al tema della genealogia di Gesù: se Dio ha scelto di legarsi a una storia umana così imperfetta, significa che egli ama operare attraverso ciò che appare debole. Accogliere questo versetto significa smettere di pretendere da noi stessi una perfezione impossibile. Possiamo invece presentare a Dio la nostra stanchezza o le nostre mancanze, sapendo che non sono ostacoli al suo amore, ma lo spazio in cui la sua grazia può agire. Diventiamo così persone più accoglienti verso noi stessi e verso gli altri, consapevoli che il valore di una vita non sta nell'essere impeccabili, ma nel lasciarsi sostenere dalla forza del Signore.",
+    "santo_biografia": "Giovanni de Matha nacque in Provenza intorno al 1150 in una famiglia nobile. Dopo aver studiato a Parigi, dove ottenne il dottorato in teologia, decise di abbracciare la vita sacerdotale. La tradizione racconta che, durante la sua prima celebrazione eucaristica, ebbe una visione profetica: vide un angelo vestito di bianco con una croce rossa e blu sul petto, che teneva per mano due prigionieri. Questo evento segnò una svolta radicale nella sua vocazione. Comprese che la sua missione non era solo lo studio, ma il servizio concreto verso i cristiani catturati e ridotti in schiavitù durante le lotte tra cristiani e musulmani nel Mediterraneo. Nel 1198, Giovanni ottenne da Papa Innocenzo III l'approvazione per fondare l'Ordine della Santissima Trinità, noto come Trinitari, con lo scopo specifico di riscattare i prigionieri. Si recò personalmente in Africa e in altre terre per trattare la liberazione degli ostaggi, esponendosi a grandi pericoli e fatiche. Per fare questo, i membri dell'ordine dovevano raccogliere fondi, vivere in estrema povertà e, se necessario, offrire se stessi come ostaggi in cambio della libertà dei prigionieri. Giovanni trascorse gli ultimi anni della sua vita a Roma, nell'ospedale di San Tommaso in Formis, continuando il suo apostolato di carità instancabile. Morì nel 1213. La sua figura è rimasta nella memoria della Chiesa come esempio di coraggio audace e di carità che non conosce confini, capace di vedere in ogni prigioniero il volto stesso di Cristo. Il suo impegno non si limitava a un aiuto materiale, ma mirava a ridonare dignità e speranza a chi era stato privato di ogni libertà e futuro, rendendo visibile la misericordia di Dio in un contesto di duri conflitti.",
+    "santo_curiosita": "L'Ordine fondato da San Giovanni de Matha fu il primo a ricevere ufficialmente il compito ecclesiale di riscattare i prigionieri. La sua caratteristica divisa bianca con una croce tricolore, composta dai colori rosso e blu, non era solo un simbolo distintivo, ma rappresentava la dedicazione totale alla Trinità, vista come fonte di ogni liberazione e riconciliazione. Nel Medioevo, questa opera di riscatto era estremamente complessa e pericolosa, richiedendo una fitta rete di contatti diplomatici e una gestione trasparente delle risorse raccolte attraverso la carità pubblica. Questo modello pionieristico di assistenza fu fondamentale in un'epoca segnata da continui scontri nel bacino del Mediterraneo.",
+    "santo_rubrica_titolo": "Una scelta decisiva",
+    "santo_rubrica": "La scelta di Giovanni non fu frutto di un impulso momentaneo, ma di una riflessione profonda nata durante la preghiera. Egli decise di mettere al centro della propria esistenza non la carriera ecclesiastica, ma il servizio agli ultimi. In un momento storico in cui la Chiesa cercava nuovi modi per declinare la carità, Giovanni comprese che la libertà dell'altro è un valore supremo. La sua decisione cambiò non solo la sua vita, ma quella di migliaia di persone che, grazie al suo impegno e a quello del suo Ordine, poterono tornare nelle proprie case e riabbracciare le famiglie.",
+    "santo_insegnamento": "Giovanni de Matha ci insegna che la fede non è un'idea astratta, ma si misura sulla capacità di vedere le catene del fratello e di fare tutto il possibile per scioglierle. Il suo esempio ci spinge a chiederci quali siano le 'schiavitù' di oggi: non solo quelle fisiche, ma anche quelle fatte di solitudine, pregiudizio e indifferenza. Essere cristiani, secondo il suo insegnamento, significa diventare strumenti di liberazione, impegnandosi attivamente per restituire dignità a chi è oppresso dal peso di situazioni che sembrano senza via d'uscita, affidando ogni sforzo alla potenza dello Spirito.",
+    "santo_passo": "Oggi, compi un gesto concreto per sostenere chi si trova in una situazione di difficoltà materiale o spirituale. Può essere un'offerta, una visita o semplicemente un ascolto attento, donando tempo a chi vive nell'isolamento o nel bisogno, senza cercare gratificazioni personali.",
+    "santo_preghiera": "Signore, per intercessione di San Giovanni de Matha, donaci la grazia di riconoscere nelle ferite dei nostri fratelli il tuo volto sofferente. Aiutaci a essere costruttori di libertà e di pace, impegnandoci con coraggio nel servizio del prossimo e testimoniando, con i fatti, la forza trasformante del tuo amore che spezza ogni catena.",
+    "preghiera": "Dio, che nella genealogia di Gesù hai intrecciato la storia del tuo amore con le vicende umane, donaci di leggere la nostra vita come parte del tuo grande progetto. Aiutaci a non temere le nostre fragilità e a camminare con fiducia, sapendo che tu sei sempre presente, pronto a sostenerci e a donarci la pace che il mondo non può dare. Amen."
+  }
+}
