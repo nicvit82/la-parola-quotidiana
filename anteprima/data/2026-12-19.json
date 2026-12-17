@@ -1,0 +1,155 @@
+{
+  "schema_version": 8,
+  "data": "2026-12-19",
+  "letture": {
+    "Prima lettura": "Gdc 13,2-7.24-25a",
+    "Salmo": "Dal Sal 70 (71)",
+    "Vangelo": "Lc 1,5-25"
+  },
+  "santo": "Sant’Anastasio I, papa",
+  "fonte": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261219",
+  "fonte_santo": "https://www.chiesacattolica.it/santo-del-giorno/?data-liturgia=20261219",
+  "vangelo_versetti": [
+    {
+      "capitolo": 1,
+      "versetto": 5,
+      "testo": "Ai dì d’Erode, re della Giudea, v’era un certo sacerdote di nome Zaccaria, della muta di Abia; e sua moglie era delle figliuole d’Aronne e si chiamava Elisabetta."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 6,
+      "testo": "Or erano ambedue giusti nel cospetto di Dio, camminando irreprensibili in tutti i comandamenti e precetti del Signore."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 7,
+      "testo": "E non aveano figliuoli, perché Elisabetta era sterile, ed erano ambedue avanzati in età."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 8,
+      "testo": "Or avvenne che esercitando Zaccaria il sacerdozio dinanzi a Dio nell’ordine della sua muta,"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 9,
+      "testo": "secondo l’usanza del sacerdozio, gli toccò a sorte d’entrar Del tempio del Signore per offrirvi il profumo;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 10,
+      "testo": "e tutta la moltitudine del popolo stava di fuori in preghiera nell’ora del profumo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 11,
+      "testo": "E gli apparve un angelo del Signore, ritto alla destra dell’altare de’ profumi."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 12,
+      "testo": "E Zaccaria, vedutolo, fu turbato e preso da spavento."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 13,
+      "testo": "Ma l’angelo gli disse: Non temere, Zaccaria, perché la tua preghiera è stata esaudita; e tua moglie Elisabetta ti partorirà un figliuolo, al quale porrai nome Giovanni."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 14,
+      "testo": "E tu ne avrai gioia ed allegrezza, e molti si rallegreranno per la sua nascita."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 15,
+      "testo": "Poiché sarà grande nel cospetto del Signore; non berrà né vino né cervogia, e sarà ripieno dello Spirito Santo fin dal seno di sua madre,"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 16,
+      "testo": "e convertirà molti de’ figliuoli d’Israele al Signore Iddio loro;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 17,
+      "testo": "ed egli andrà innanzi a lui con lo spirito e con la potenza d’Elia, per volgere i cuori de’ padri ai figliuoli e i ribelli alla saviezza de’ giusti, affin di preparare al Signore un popolo ben disposto."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 18,
+      "testo": "E Zaccaria disse all’angelo: A che conoscerò io questo? Perch’io son vecchio e mia moglie è avanti nell’età."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 19,
+      "testo": "E l’angelo, rispondendo, gli disse: Io son Gabriele, che sto davanti a Dio; e sono stato mandato a parlarti e recarti questa buona notizia."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 20,
+      "testo": "Ed ecco, tu sarai muto, e non potrai parlare fino al giorno che queste cose avverranno, perché non hai creduto alle mie parole che si adempiranno a suo tempo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 21,
+      "testo": "Il popolo intanto stava aspettando Zaccaria, e si maravigliava che s’indugiasse tanto nel tempio."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 22,
+      "testo": "Ma quando fu uscito, non potea parlar loro; e capirono che avea avuto una visione nel tempio; ed egli faceva loro dei segni e rimase muto."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 23,
+      "testo": "E quando furon compiuti i giorni del suo ministero, egli se ne andò a casa sua."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 24,
+      "testo": "Or dopo que’ giorni, Elisabetta sua moglie rimase incinta; e si tenne nascosta per cinque mesi, dicendo:"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 25,
+      "testo": "Ecco quel che il Signore ha fatto per me ne’ giorni nei quali ha rivolto a me lo sguardo per togliere il mio vituperio fra gli uomini."
+    }
+  ],
+  "vangelo_traduzione": "Riveduta 1927",
+  "vangelo_parziale": false,
+  "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/1/",
+  "santo_immagine": {
+    "url": "data/images/39425607824afd1ec710.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Anastasius_I.jpg",
+    "licenza": "Public domain",
+    "autore": "Unknown author Unknown author",
+    "licenza_url": ""
+  },
+  "vangelo_immagine": null,
+  "versetto_riferimento": "Rm 15,13",
+  "versetto_testo": "Or l’Iddio della speranza vi riempia d’ogni allegrezza e d’ogni pace nel vostro credere, onde abbondiate nella speranza, mediante la potenza dello Spirito Santo.",
+  "versetto_traduzione": "Riveduta 1927",
+  "versetto_url": "https://ebible.org/ita1927/ROM15.htm",
+  "riflessione": {
+    "liturgia_sintesi": "Le letture annunciano l'irruzione della grazia di Dio in situazioni di apparente sterilità umana. Attraverso figure bibliche e il racconto del Battista, la liturgia sottolinea come la fedeltà a Dio apra prospettive inattese, trasformando il silenzio e l'attesa in un tempo propizio per il compimento della Sua promessa.",
+    "santo_intro": "Sant'Anastasio I, pontefice romano di fine IV secolo, è una figura che ci invita alla fedeltà dottrinale e alla sollecitudine pastorale in tempi complessi. Conosciamone il profilo e l'impegno per l'unità della Chiesa.",
+    "titolo": "Il silenzio fecondo di Zaccaria",
+    "racconto": "Zaccaria, un sacerdote anziano di stirpe sacerdotale, svolge il suo turno nel tempio di Gerusalemme. Mentre brucia l'incenso davanti all'altare, gli appare l'angelo Gabriele. Nonostante l'età avanzata sua e della moglie Elisabetta, l'angelo gli annuncia la nascita di un figlio, Giovanni, che sarà ricolmo di Spirito Santo e preparerà il popolo al Signore. Zaccaria, dubbioso a causa della loro condizione sterile, chiede un segno. L'angelo, identificandosi come colui che sta alla presenza di Dio, lo punisce per la sua incredulità rendendolo muto fino al compimento della promessa. Quando Zaccaria esce dal tempio, non riesce a parlare, comunicando solo a gesti. Al termine del suo servizio, torna a casa. Successivamente, Elisabetta rimane incinta e, colpita dalla grazia divina, sceglie di ritirarsi in isolamento, ringraziando Dio per aver rimosso la vergogna dell'infertilità che pesava sulla loro condizione sociale e familiare.",
+    "contesto": "Il Vangelo secondo Luca si apre presentando le radici giudaiche della storia della salvezza. Zaccaria ed Elisabetta incarnano il 'resto d'Israele' fedele che attende la venuta del Messia. Il contesto storico è quello della Giudea sotto il dominio romano e la reggenza di Erode il Grande. Il tempio di Gerusalemme, dove avviene l'annuncio, è il centro del culto e della rivelazione. L'episodio del mutismo di Zaccaria non è solo un castigo, ma un segno profetico che sottolinea la potenza della parola di Dio superiore ai limiti biologici e razionali dell'uomo. Questa narrazione richiama la sterilità di Sara, moglie di Abramo, evocando la continuità tra l'antica promessa fatta ai patriarchi e la nuova era che sta per sorgere con la nascita di Giovanni Battista, precursore di Gesù. L'isolamento di Elisabetta sottolinea inoltre la sacralità e l'intimità del dono della vita, lontano dalla frenesia del mondo esterno.",
+    "meditazione": "Il brano ci pone di fronte al mistero dell'azione di Dio, che interviene laddove l'esperienza umana dichiara la fine di ogni possibilità. La sterilità di Zaccaria ed Elisabetta riflette spesso le nostre personali 'sterilità': progetti bloccati, attese dilatate, speranze che il tempo sembra aver consumato. La fede non è assenza di domande, come dimostra Zaccaria, ma è la capacità di accogliere il mistero quando esso supera le nostre categorie logiche. Il silenzio imposto al sacerdote è un passaggio necessario: non è una punizione fine a se stessa, ma una 'scuola di ascolto'. Nel silenzio, le parole umane si placano affinché la Parola di Dio possa finalmente risuonare nel cuore. La grazia, in questo senso, opera per vie che spesso ci spiazzano, richiedendo un abbandono che va oltre il calcolo delle probabilità. La figura di Giovanni, che sarà annunciato fin dal grembo materno, rappresenta la pienezza dello Spirito Santo che trasforma un fatto biologico in un evento di salvezza per molti. Il vero limite non è la nostra età o la nostra debolezza, ma la difficoltà di fidarsi di colui che ha creato il tempo e la vita. Imparare a fare silenzio, come Zaccaria, è il primo passo per tornare a credere che il domani, pur nelle incertezze, è custodito da Dio.",
+    "applicazione": "Quante volte ci sentiamo bloccati, convinti che per noi non ci sia più nulla di nuovo da sperare? L'incontro di Zaccaria ci insegna che il tempo di Dio è diverso dal nostro. Nella vita quotidiana, questo significa smettere di misurare tutto sulla nostra efficienza o sulla riuscita immediata dei nostri sforzi. A volte, la stanchezza o la sensazione di aver dato tutto senza risultati tangibili ci porta al cinismo. Eppure, proprio nel 'tempio' della nostra quotidianità – nelle relazioni familiari, nel lavoro, nella solitudine – la grazia può bussare. È importante accogliere le interruzioni, anche quelle che ci risultano ostili, come spazi di ascolto più profondo. Forse la 'muta' di Zaccaria è una provocazione a praticare il silenzio digitale o mentale, per non perdere la voce che parla dentro di noi. Non occorre che le cose vadano come abbiamo pianificato per riconoscere la presenza di Dio. Possiamo iniziare a cercare piccoli segnali di una vita che germoglia dove pensavamo ci fosse solo arido suolo. Non si tratta di forzare la speranza con l'ottimismo, ma di riconoscere, come Elisabetta, il momento in cui Dio toglie il peso dal nostro cuore, permettendoci di ripartire. In ogni circostanza, anche la più stancante, esiste un varco in cui la vita può fiorire inaspettatamente, purché manteniamo il cuore aperto a lasciarci sorprendere dalla Sua fedeltà, capace di trasformare il nostro scoraggiamento in una gioia silenziosa e profonda.",
+    "passo": "Oggi cercherò di ritagliarmi cinque minuti di silenzio reale, staccando ogni dispositivo, per ascoltare ciò che il presente mi offre senza pretendere risposte immediate, ma restando in ascolto della possibilità che qualcosa di nuovo possa germogliare nel mio cuore.",
+    "versetto_parafrasi": "Il Signore è la fonte di ogni speranza e mi dona la pienezza della pace e della gioia nel credere, affinché io possa sovrabbondare di speranza grazie alla forza dello Spirito Santo.",
+    "versetto_contesto": "Il versetto 13 di Romani 15 è parte di un'esortazione di Paolo alla comunità di Roma, composta da cristiani di diversa provenienza. Paolo invita all'armonia e all'accoglienza reciproca, pregando affinché Dio, autore di ogni consolazione, colmi i fedeli di gioia e pace. Questa benedizione conclusiva esprime la fiducia che la coesione comunitaria non nasce solo da sforzi umani, ma è un dono divino che si ottiene attraverso la perseveranza nella fede.",
+    "versetto_applicazione": "Questo versetto ci ricorda che la speranza non è un sentimento passeggero, ma una forza attiva che deriva dallo Spirito. Nel tema odierno, essa diventa l'antidoto allo scoraggiamento di chi, come Zaccaria, vede solo i propri limiti. La gioia e la pace in cui Paolo spera per i credenti sono gli stessi frutti che scaturiscono dall'accettazione della volontà di Dio, permettendoci di superare ogni 'sterilità' interiore con la certezza che la nostra vita è nelle mani di un Dio che non dimentica le sue promesse.",
+    "santo_biografia": "Sant’Anastasio I fu eletto vescovo di Roma verso la fine del IV secolo, in un periodo di grandi fermenti teologici e cambiamenti per la Chiesa nascente. Il suo pontificato, sebbene circoscritto a pochi anni tra il 399 e il 401, si distinse per una ferma guida pastorale e per una lucida difesa della fede, in un momento in cui le dispute dottrinali rischiavano di lacerare l'unità dei cristiani. Anastasio è ricordato in particolare per il suo rigoroso impegno contro le interpretazioni estremiste delle opere di Origene, un teologo di grande influenza la cui eredità intellettuale era stata oggetto di accesi dibattiti in Oriente. Con grande prudenza e senso della misura, il papa cercò di preservare la genuinità dell'insegnamento evangelico, senza cedere a facili estremismi. Oltre all'aspetto teologico, Anastasio si distinse per la sua carità pastorale, mantenendo una corrispondenza cordiale e fraterna con i grandi Padri del suo tempo, tra cui san Girolamo e Paolino di Nola. Fu un pontefice che seppe tessere relazioni di stima reciproca, contribuendo a mantenere viva la comunione tra le diverse sedi episcopali, nonostante le distanze geografiche e le divergenze di vedute. La sua vita fu caratterizzata da una profonda semplicità: egli non cercò mai il protagonismo, ma si offrì come custode della tradizione apostolica, ponendo le basi per un consolidamento dell'autorità morale del vescovo di Roma. La sua morte, avvenuta nel 401, lasciò un segno di stabilità in una Chiesa che stava imparando a confrontarsi con le sfide di un impero in trasformazione, lasciando ai posteri l'esempio di un pastore che aveva saputo conciliare la fermezza delle convinzioni con la delicatezza dell'animo, sempre orientato al bene comune dell'intera comunità dei credenti.",
+    "santo_curiosita": "Anastasio I è celebrato soprattutto per la sua intelligenza diplomatica. In un'epoca segnata da forti tensioni, egli seppe distinguere tra la ricerca teologica sincera e le deviazioni dottrinali, dimostrando una capacità di discernimento che all'epoca era fondamentale per la sopravvivenza pacifica della Chiesa. Le testimonianze storiche, tra cui quelle di san Girolamo, lo descrivono come un uomo di 'povertà apostolica' e grande sollecitudine, caratteristiche che lo resero una figura di riferimento per i contemporanei che cercavano un modello di umiltà autentica in un ruolo di grande responsabilità.",
+    "santo_rubrica_titolo": "Una scelta decisiva",
+    "santo_rubrica": "Il pontificato di Anastasio I fu una scelta costante per l'unità. In un tempo in cui le dispute rischiavano di frammentare la fede, egli scelse di non arroccarsi in posizioni rigide ma di dialogare, cercando sempre ciò che univa le diverse comunità. La sua fu una missione di paciere, che dimostrò come l'autorità, se vissuta con umiltà e spirito di servizio, possa diventare strumento di coesione, trasformando i conflitti in opportunità per riscoprire il nucleo essenziale del messaggio di Cristo.",
+    "santo_insegnamento": "Sant'Anastasio insegna che la fedeltà non significa chiusura o intransigenza, ma capacità di discernere la Verità con spirito di carità. Il suo esempio ci invita a non temere le complessità del nostro tempo, incoraggiandoci a cercare sempre la mediazione e l'ascolto, convinti che solo nel dialogo vissuto con onestà si possa costruire un cammino comune. La sua vita resta un richiamo alla responsabilità individuale di ogni cristiano nel custodire la bellezza della fede, senza smarrire mai il senso della fraternità.",
+    "santo_passo": "Imita il discernimento di Anastasio: di fronte a un conflitto o a un disaccordo oggi, non rispondere d'impulso. Fermati, ascolta le ragioni dell'altro e cerca una parola di pace che edifichi invece di dividere.",
+    "santo_preghiera": "Signore, per intercessione di Sant'Anastasio I, concedici la grazia di essere costruttori di pace e custodi attenti della tua verità. Aiutaci a discernere con umiltà i segni della tua presenza, affinché il nostro operare sia sempre orientato all'unità della tua Chiesa e al bene di ogni fratello.",
+    "preghiera": "Signore, aiutami a vivere il silenzio come spazio di accoglienza della tua promessa. Quando la vita sembra arida, rendimi capace di attendere con fiducia, sapendo che tu operi in me oltre ogni mia logica umana. Sostienimi nel quotidiano e rendimi pronto a riconoscere i tuoi doni, anche inaspettati. Amen."
+  }
+}
