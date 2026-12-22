@@ -1,0 +1,170 @@
+{
+  "schema_version": 8,
+  "data": "2026-12-24",
+  "letture": {
+    "Prima lettura": "Is 62,1-5",
+    "Salmo": "Dal Sal 88 (89)",
+    "Seconda lettura": "At 13,16-17.22-25",
+    "Vangelo": "Mt 1,1-25"
+  },
+  "santo": "Santi antenati di Gesù Cristo",
+  "fonte": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261224",
+  "fonte_santo": "https://www.chiesacattolica.it/santo-del-giorno/?data-liturgia=20261224",
+  "vangelo_versetti": [
+    {
+      "capitolo": 1,
+      "versetto": 1,
+      "testo": "Genealogia di Gesù Cristo figliuolo di Davide, figliuolo d’Abramo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 2,
+      "testo": "Abramo generò Isacco; Isacco generò Giacobbe; Giacobbe generò Giuda e i suoi fratelli;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 3,
+      "testo": "Giuda generò Fares e Zara da Tamar; Fares generò Esrom; Esrom generò Aram;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 4,
+      "testo": "Aram generò Aminadab; Aminadab generò Naasson; Naasson generò Salmon;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 5,
+      "testo": "Salmon generò Booz da Rahab; Booz generò Obed da Ruth; Obed generò Iesse,"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 6,
+      "testo": "e Iesse generò Davide, il re. E Davide generò Salomone da quella ch’era stata moglie d’Uria;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 7,
+      "testo": "Salomone generò Roboamo; Roboamo generò Abia; Abia generò Asa;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 8,
+      "testo": "Asa generò Giosafat; Giosafat generò Ioram; Ioram generò Uzzia;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 9,
+      "testo": "Uzzia generò Ioatam; Ioatam generò Achaz; Achaz generò Ezechia;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 10,
+      "testo": "Ezechia generò Manasse; Manasse generò Amon; Amon generò Giosia;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 11,
+      "testo": "Giosia generò Ieconia e i suoi fratelli al tempo della deportazione in Babilonia."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 12,
+      "testo": "E dopo la deportazione in Babilonia, Ieconia generò Salatiel; Salatiel generò Zorobabel;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 13,
+      "testo": "Zorobabel generò Abiud; Abiud generò Eliachim; Eliachim generò Azor;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 14,
+      "testo": "Azor generò Sadoc; Sadoc generò Achim; Achim generò Eliud;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 15,
+      "testo": "Eliud generò Eleazaro; Eleazaro generò Mattan; Mattan generò Giacobbe;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 16,
+      "testo": "Giacobbe generò Giuseppe, il marito di Maria, dalla quale nacque Gesù, che è chiamato Cristo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 17,
+      "testo": "Così da Abramo fino a Davide sono in tutto quattordici generazioni; e da Davide fino alla deportazione in Babilonia, quattordici generazioni; e dalla deportazione in Babilonia fino a Cristo, quattordici generazioni."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 18,
+      "testo": "Or la nascita di Gesù Cristo avvenne in questo modo. Maria, sua madre, era stata promessa sposa a Giuseppe; e prima che fossero venuti a stare insieme, si trovò incinta per virtù dello Spirito Santo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 19,
+      "testo": "E Giuseppe, suo marito, essendo uomo giusto e non volendo esporla ad infamia, si propose di lasciarla occultamente."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 20,
+      "testo": "Ma mentre avea queste cose nell’animo, ecco che un angelo del Signore gli apparve in sogno, dicendo: Giuseppe, figliuol di Davide, non temere di prender teco Maria tua moglie; perché ciò che in lei è generato, è dallo Spirito Santo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 21,
+      "testo": "Ed ella partorirà un figliuolo, e tu gli porrai nome Gesù, perché è lui che salverà il suo popolo dai loro peccati."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 22,
+      "testo": "Or tutto ciò avvenne, affinché si adempiesse quello che era stato detto dal Signore per mezzo del profeta:"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 23,
+      "testo": "Ecco, la vergine sarà incinta e partorirà un figliuolo, al quale sarà posto nome Emmanuele, che, interpretato, vuol dire: “Iddio con noi”."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 24,
+      "testo": "E Giuseppe, destatosi dal sonno, fece come l’angelo del Signore gli avea comandato, e prese con sé sua moglie;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 25,
+      "testo": "e non la conobbe finch’ella non ebbe partorito un figlio; e gli pose nome Gesù."
+    }
+  ],
+  "vangelo_traduzione": "Riveduta 1927",
+  "vangelo_parziale": false,
+  "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Mt/1/",
+  "santo_immagine": null,
+  "vangelo_immagine": null,
+  "versetto_riferimento": "Sof 3,17",
+  "versetto_testo": "L’Eterno, il tuo Dio, è in mezzo a te, come un Potente che salva; egli si rallegrerà con gran gioia per via di te, si acqueterà nell’amor suo, esulterà, per via di te, con gridi di gioia”.",
+  "versetto_traduzione": "Riveduta 1927",
+  "versetto_url": "https://ebible.org/ita1927/ZEP03.htm",
+  "riflessione": {
+    "liturgia_sintesi": "La liturgia odierna, in attesa della nascita del Salvatore, traccia il cammino che conduce a Gesù attraverso la storia dell'umanità. Dalla promessa fatta a Davide, passando per le generazioni bibliche, emerge la fedeltà di Dio che si incarna in Giuseppe e Maria, portando a compimento le antiche profezie sull'Emmanuele.",
+    "santo_intro": "In questo giorno vigilia di Natale, contempliamo gli antenati di Gesù. Invitiamo a conoscere questi personaggi, talvolta oscuri, che con la loro vita hanno preparato, passo dopo passo, la venuta del Messia tra gli uomini.",
+    "titolo": "La genealogia della salvezza",
+    "racconto": "Il brano inizia presentando la genealogia di Gesù, figlio di Davide e di Abramo. L'elenco ripercorre le generazioni, da Abramo fino a Giuseppe, lo sposo di Maria. In questo contesto, viene descritta la situazione di Maria: promessa sposa a Giuseppe, si trova incinta per opera dello Spirito Santo. Giuseppe, uomo giusto, di fronte a questa notizia che non comprende, decide di lasciarla segretamente per non esporla al disonore pubblico. Mentre medita su ciò, un angelo gli appare in sogno e lo rassicura, invitandolo a non temere di prendere con sé Maria, poiché il concepimento è opera dello Spirito. L'angelo annuncia che lei darà alla luce un figlio, al quale Giuseppe dovrà imporre il nome di Gesù, colui che salverà il popolo dai peccati. L'evangelista nota che ciò avviene per adempiere la profezia dell'Emmanuele, che significa 'Dio con noi'. Risvegliatosi, Giuseppe agisce con obbedienza: prende con sé Maria e, al momento opportuno, impone al nascituro il nome di Gesù.",
+    "contesto": "Questo brano apre il Vangelo secondo Matteo, ponendo fin da subito la figura di Gesù all'interno di una continuità storica precisa. La genealogia non è un semplice elenco, ma un messaggio teologico che inserisce Gesù nella stirpe regale di Davide e nel patto promesso ad Abramo. Inserire nomi di peccatori e figure femminili insolite sottolinea come l'opera di Dio attraversi l'intera storia umana, anche nei suoi momenti più fragili o complessi. Giuseppe appare qui come il 'giusto', termine che nella Bibbia indica chi aderisce alla volontà di Dio. L'episodio del sogno è un richiamo esplicito alla tradizione veterotestamentaria, dove Dio parla nei sogni per guidare i suoi servitori in momenti di svolta. Il riferimento profetico a Isaia chiarisce che l'evento non è un caso isolato, ma il compimento di un'attesa millenaria. L'Emmanuele, 'Dio con noi', diventa la chiave di lettura di tutto il Vangelo: la presenza divina non è più distante, ma cammina accanto all'umanità.",
+    "meditazione": "La genealogia di Gesù è un invito a guardare alla nostra esistenza come parte di una storia più grande, dove le vicende umane si intrecciano con il disegno provvidenziale di Dio. Spesso immaginiamo la fede come un cammino lineare e senza ombre, ma l'elenco dei nomi citati ci ricorda che tra gli antenati del Messia vi sono stati uomini e donne imperfetti, conflitti e tempi bui. Dio sceglie di entrare in questo flusso di vita reale, fatta di gioie ma anche di errori e sofferenze. L'incarnazione non è un fatto etereo, ma una scelta radicale di Dio di abitare le nostre medesime condizioni storiche. La figura di Giuseppe è centrale in questo senso. Egli rappresenta la capacità di fidarsi oltre ogni evidenza contraria. Il suo 'giustizia' è amore premuroso: non cerca la legge punitiva, ma la custodia della vita di Maria. Quando gli viene chiesto di accogliere l'imprevisto, di andare oltre la logica umana, egli sceglie il silenzio dell'obbedienza e della fede. La sua missione è quella di accogliere il dono di Dio, proteggendolo e riconoscendolo come 'Gesù', che significa 'Dio salva'. In questo modo, il Natale ci insegna che la fede non è l'assenza di dubbi o di crisi, ma la capacità di riconoscere la presenza di Dio proprio quando la nostra vita sembra inaspettata o difficile da comprendere. Accogliere l'Emmanuele oggi significa fare spazio al Signore nei momenti in cui ci sentiamo spiazzati, proprio come Giuseppe, permettendo alla sua Parola di trasformare il nostro timore in un atto di fiducia operativa, in cui Dio continua a operare nel mondo attraverso di noi.",
+    "applicazione": "Quante volte ci sentiamo confusi di fronte agli eventi della nostra vita, cercando di controllare tutto per paura di non essere all'altezza? Giuseppe ci mostra un'altra via: quella dell'accoglienza che non pretende di comprendere tutto subito, ma si affida. Oggi, in un mondo che corre freneticamente, essere 'giusti' come Giuseppe significa essere persone capaci di fermarsi, di non giudicare frettolosamente le situazioni che ci appaiono incomprensibili, specialmente nelle relazioni. Significa dare fiducia, come quando un collega sembra non collaborare e decidiamo di guardare oltre, o quando una situazione familiare complessa richiede non una reazione rabbiosa, ma uno spazio di riflessione e protezione. La fede, in questo senso, diventa un esercizio quotidiano di 'sogno', ovvero di capacità di vedere oltre la superficie, lasciando che la voce di Dio illumini le nostre decisioni. Non serve essere eroi o avere risposte infallibili. Basta la volontà di 'prendere con sé' ciò che ci è affidato: una persona, un progetto, un limite personale, sapendo che non siamo soli. L'Emmanuele è proprio questo: la promessa che, qualunque sia la nostra condizione, non camminiamo da soli. Possiamo portare con noi questa consapevolezza nelle piccole azioni: una parola gentile in un momento di tensione, la scelta di non alimentare polemiche sterili, o semplicemente il dedicare un momento al silenzio per ritrovare la pace interiore. Vivere il Natale significa permettere a questa presenza di abitare le nostre giornate, rendendoci capaci di cura e di speranza, trasformando anche le nostre attese più stanche in momenti di nuova luce.",
+    "passo": "Scegli un momento oggi, nel pieno delle tue attività, per fermarti in silenzio. Anche solo per un minuto, chiudi gli occhi e ripeti dentro di te: 'Dio è qui con me'. Lascia che questa consapevolezza ti aiuti a gestire con serenità il prossimo impegno o la prossima conversazione, cercando di agire con la pazienza e la delicatezza che hanno contraddistinto il gesto di Giuseppe.",
+    "versetto_parafrasi": "Il Signore, che è potente e capace di salvare, si rallegra profondamente per la nostra presenza, trovando in noi la sua gioia e il suo riposo nell'amore.",
+    "versetto_contesto": "Il profeta Sofonia vive in un tempo di crisi per il popolo di Israele. In questo versetto, egli rivolge un annuncio di speranza alla 'figlia di Sion', ovvero a Gerusalemme, personificazione del popolo di Dio. Nonostante le difficoltà storiche, il profeta assicura che Dio non è un'entità distante, ma sta 'in mezzo' al suo popolo. L'immagine è potentissima: il Creatore non si limita a osservare, ma interviene, salva e, soprattutto, prova una gioia profonda nel prendersi cura dei suoi figli. È un rovesciamento totale: non siamo solo noi a cercare Dio, ma è Lui che esulta per noi, trovando nell'amore il suo riposo.",
+    "versetto_applicazione": "Questa immagine biblica di un Dio che si rallegra per la nostra esistenza è un antidoto potente contro il senso di solitudine. Spesso pensiamo alla fede come a un insieme di obblighi o sforzi personali per compiacere qualcuno. Il versetto di Sofonia ci ricorda invece che al centro della vita cristiana c'è l'amore gratuito di Dio, che gioisce della nostra presenza. Se Dio trova la sua gioia in noi, allora anche noi possiamo guardare alle nostre giornate con occhi diversi. Accogliere questa verità significa smettere di misurare il nostro valore solo in base ai successi o ai fallimenti. Come Giuseppe ha accolto il dono del figlio, così siamo invitati ad accogliere il fatto di essere amati e cercati dal Signore. Questa consapevolezza cambia il modo in cui ci poniamo verso gli altri: se siamo amati in modo così profondo, possiamo diventare portatori di quella stessa gioia e accoglienza, rendendo 'Dio con noi' visibile in ogni nostra relazione.",
+    "santo_biografia": "Sebbene non siano persone in senso moderno, la tradizione cattolica dedica questa giornata alla memoria dei santi antenati di Gesù Cristo. Questa celebrazione non si riferisce a individui singoli canonizzati, ma all'intero lignaggio di cui parla l'evangelista Matteo all'inizio del suo Vangelo. La genealogia, definita 'di Gesù Cristo, figlio di Davide, figlio di Abramo', è un mosaico di personaggi che hanno attraversato la storia di Israele, portando con sé le promesse di Dio. Tra questi, incontriamo re, profeti, ma anche persone comuni, figure femminili come Tamar, Rahab, Ruth e la sposa di Uria, che hanno tutte contribuito in modo diverso a tessere la trama che ha condotto alla nascita del Messia. Questa memoria liturgica ci permette di riflettere su come la storia della salvezza non sia astratta, ma poggi su fondamenta umane reali, talvolta segnate da fragilità, errori e prove, esattamente come la nostra vita. La venerazione di questi antenati è un modo per onorare il cammino millenario di un popolo che ha saputo custodire la fede attraverso le generazioni. Non si tratta di celebrare la perfezione dei singoli, ma la fedeltà di Dio che ha saputo utilizzare ogni vicenda, anche la più oscura, per preparare la venuta del Salvatore. È un atto di umiltà che ci spinge a riconoscere le nostre radici, capendo che ognuno di noi è parte di una storia che ci precede e ci supera. Celebrare gli antenati significa ricordare che la venuta di Cristo è il culmine di un lungo processo, una storia che si è fatta carne in un contesto geografico e temporale ben definito, confermando che il Dio dei cristiani è un Dio che entra concretamente nella storia umana per redimerla.",
+    "santo_curiosita": "L'elenco delle generazioni nel Vangelo di Matteo non è un documento genealogico moderno inteso come certificazione anagrafica. Nell'antichità, la stesura di genealogie serviva a stabilire l'appartenenza a una stirpe e a rivendicare legittimità. La presenza di quattro donne nella genealogia di Gesù – Tamar, Rahab, Ruth e la moglie di Uria – era assolutamente insolita per la cultura ebraica del tempo, che solitamente elencava solo gli uomini. Questo dettaglio storico sottolinea la volontà dell'evangelista di mostrare come l'amore di Dio superi le barriere sociali e culturali, includendo anche chi era considerato 'straniero' o segnato da storie complesse.",
+    "santo_rubrica_titolo": "Una pagina di storia",
+    "santo_rubrica": "Gli antenati di Gesù non sono figure mitologiche, ma volti che hanno incarnato attesa e speranza. Ricordarli significa riconoscere che il Natale non cade dal cielo per caso, ma è il frutto di una storia di fede vissuta giorno per giorno. La loro vita ci ricorda che Dio scrive pagine di storia utilizzando anche le nostre vite imperfette, trasformando ogni sforzo di fedeltà, anche piccolo e nascosto, in un tassello prezioso del suo piano. La loro presenza ci insegna che non siamo mai soli, perché siamo sempre parte di una rete invisibile di testimoni.",
+    "santo_insegnamento": "L'insegnamento che proviene dalla contemplazione degli antenati è la pazienza. Il piano di Dio si è sviluppato attraverso epoche diverse, momenti di esilio, di splendore e di caduta. Questo ci insegna che il tempo di Dio non coincide con la nostra fretta. A volte vorremmo risposte immediate, soluzioni rapide ai nostri problemi, ma la storia di questo lungo cammino ci suggerisce di fidarci del fatto che, anche quando non vediamo frutti immediati, il Signore sta operando silenziosamente, preparando il terreno per ciò che ha in serbo per ciascuno di noi.",
+    "santo_passo": "Oggi prova a risalire alle tue radici. Se hai dei nonni o delle persone anziane, cerca di chiamarli o di pensare a loro con gratitudine. Rifletti sul fatto che sei il frutto di una lunga serie di vite che ti hanno trasmesso qualcosa di prezioso, di cui oggi sei il custode.",
+    "santo_preghiera": "Signore, ti ringraziamo per tutti coloro che, nel corso dei secoli, hanno custodito la fede e ci hanno trasmesso la vita. Aiutaci a onorare il nostro passato e a vivere il presente con la stessa fiducia, certi che anche noi siamo parte del tuo cammino di salvezza.",
+    "preghiera": "Dio onnipotente, che nell'attesa del Natale ci fai contemplare la storia dei tuoi figli, dona ai nostri cuori la pace di Giuseppe e la fiducia di Maria. Insegnaci ad accogliere il mistero della tua presenza in ogni circostanza e rendici testimoni coraggiosi del tuo amore che, incarnandosi, abita per sempre in mezzo a noi. Amen."
+  }
+}
