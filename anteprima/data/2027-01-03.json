@@ -1,0 +1,141 @@
+{
+  "schema_version": 8,
+  "data": "2027-01-03",
+  "letture": {
+    "Prima lettura": "Sir 24,1-4.12-16",
+    "Salmo": "Dal Sal 147",
+    "Seconda lettura": "Ef 1,3-6.15-18",
+    "Vangelo": "Gv 1,1-18"
+  },
+  "santo": "Santissimo Nome di Gesù",
+  "fonte": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270103",
+  "fonte_santo": "https://www.chiesacattolica.it/santo-del-giorno/?data-liturgia=20270103",
+  "vangelo_versetti": [
+    {
+      "capitolo": 1,
+      "versetto": 1,
+      "testo": "Nel principio era la Parola, e la Parola era con Dio, e la Parola era Dio."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 2,
+      "testo": "Essa era nel principio con Dio."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 3,
+      "testo": "Ogni cosa è stata fatta per mezzo di lei; e senza di lei neppure una delle cose fatte è stata fatta."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 4,
+      "testo": "In lei era la vita; e la vita era la luce degli uomini;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 5,
+      "testo": "e la luce splende nelle tenebre, e le tenebre non l’hanno ricevuta."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 6,
+      "testo": "Vi fu un uomo mandato da Dio, il cui nome era Giovanni."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 7,
+      "testo": "Egli venne come testimone per render testimonianza alla luce, affinché tutti credessero per mezzo di lui."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 8,
+      "testo": "Egli stesso non era la luce, ma venne per render testimonianza alla luce."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 9,
+      "testo": "La vera luce che illumina ogni uomo, era per venire nel mondo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 10,
+      "testo": "Egli era nel mondo, e il mondo fu fatto per mezzo di lui, ma il mondo non l’ha conosciuto."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 11,
+      "testo": "E’ venuto in casa sua, e i suoi non l’hanno ricevuto;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 12,
+      "testo": "ma a tutti quelli che l’hanno ricevuto egli ha dato il diritto di diventar figliuoli di Dio; a quelli, cioè, che credono nel suo nome;"
+    },
+    {
+      "capitolo": 1,
+      "versetto": 13,
+      "testo": "i quali non son nati da sangue, né da volontà di carne, né da volontà d’uomo, ma son nati da Dio."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 14,
+      "testo": "E la Parola è stata fatta carne ed ha abitato per un tempo fra noi, piena di grazia e di verità; e noi abbiam contemplata la sua gloria, gloria come quella dell’Unigenito venuto da presso al Padre."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 15,
+      "testo": "Giovanni gli ha resa testimonianza ed ha esclamato, dicendo: Era di questo che io dicevo: Colui che vien dietro a me mi ha preceduto, perché era prima di me."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 16,
+      "testo": "Infatti, è della sua pienezza che noi tutti abbiamo ricevuto, e grazia sopra grazia."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 17,
+      "testo": "Poiché la legge è stata data per mezzo di Mosè; la grazia e la verità son venute per mezzo di Gesù Cristo."
+    },
+    {
+      "capitolo": 1,
+      "versetto": 18,
+      "testo": "Nessuno ha mai veduto Iddio; l’unigenito Figliuolo, che è nel seno del Padre, è quel che l’ha fatto conoscere."
+    }
+  ],
+  "vangelo_traduzione": "Riveduta 1927",
+  "vangelo_parziale": false,
+  "vangelo_cei_url": "https://www.bibbiaedu.it/CEI2008/nt/Gv/1/",
+  "santo_immagine": {
+    "url": "data/images/5310750e4ac4e244bda3.jpg",
+    "fonte": "https://commons.wikimedia.org/wiki/File:IHS_monogram_Gesu.jpg",
+    "licenza": "Public domain",
+    "autore": "Jastrow",
+    "licenza_url": ""
+  },
+  "vangelo_immagine": null,
+  "versetto_riferimento": "1Gv 4,19",
+  "versetto_testo": "Noi amiamo perché Egli ci ha amati il primo.",
+  "versetto_traduzione": "Riveduta 1927",
+  "versetto_url": "https://ebible.org/ita1927/1JN04.htm",
+  "riflessione": {
+    "liturgia_sintesi": "Il prologo del Vangelo di Giovanni proclama l'Incarnazione: il Verbo, Dio dall'eternità, si fa uomo per abitare tra noi. La liturgia odierna celebra la manifestazione divina nella storia umana, invitandoci a contemplare la gloria del Figlio, luce che illumina ogni uomo, rendendoci partecipi della sua grazia e verità.",
+    "santo_intro": "Celebriamo oggi il Santissimo Nome di Gesù. Questo giorno ci invita a riflettere sulla profondità della fede cristiana, che trova nel Nome di Gesù non una formula magica, ma l'identità profonda di Dio presente in mezzo a noi.",
+    "titolo": "Il Verbo si fa carne",
+    "racconto": "Il brano apre con una visione grandiosa: fin dal principio esiste la Parola, il Verbo, che è Dio stesso. Per mezzo di questa Parola tutto è stato creato, ed essa è la vita e la luce che brilla nelle tenebre, sebbene molti non l'abbiano riconosciuta. Un uomo, Giovanni, è inviato a testimoniare questa luce, che è venuta nel mondo per illuminare ogni essere umano. Incredibilmente, la Parola è venuta nella sua creazione, ma il mondo non l'ha compresa. Tuttavia, a coloro che l'hanno accolta, è stato concesso di diventare figli di Dio, non per nascita naturale, ma per un nuovo dono divino. Il momento culminante del racconto è quando questa Parola eterna si fa carne, diventando uomo e vivendo in mezzo a noi. In questo modo abbiamo potuto contemplare la sua gloria, la gloria dell'Unigenito che viene dal Padre, portando grazia e verità. Giovanni Battista conferma questa realtà, riconoscendo che Gesù esisteva già prima di lui, e da questa pienezza divina tutti noi abbiamo ricevuto, scoperta dopo scoperta, una grazia inesauribile.",
+    "contesto": "Il brano fa parte del prologo del Vangelo secondo Giovanni. Diversamente dai vangeli sinottici che iniziano con la nascita storica o il battesimo, Giovanni parte dall'eternità. Questo testo è una solenne dichiarazione teologica scritta alla fine del I secolo per una comunità che rifletteva sul significato profondo della fede in Cristo. Il termine 'Verbo' (Logos in greco) richiama la sapienza creatrice di Dio presente nell'Antico Testamento, che qui viene personificata in Gesù. Il contesto storico è quello di una comunità di credenti che, vivendo in un mondo talvolta ostile, cerca di affermare con forza che l'invisibile Dio si è reso visibile in un uomo concreto. È una dichiarazione di fede che vuole fondare tutto sulla realtà storica di Gesù: la fede non è una filosofia astratta, ma un incontro reale con Dio che si è fatto uomo, è vissuto in una terra specifica e ha camminato tra i suoi contemporanei.",
+    "meditazione": "Meditare sul Prologo di Giovanni significa confrontarsi con l'umiltà estrema di Dio. Il Vangelo ci dice che il Creatore dell'universo non è rimasto in un'astrazione lontana, ma ha scelto di entrare nella limitatezza del tempo e della carne umana. È questo il mistero dell'Incarnazione: la Parola, che è il pensiero stesso di Dio, diventa un suono, un volto, una presenza che occupa spazio. Questa scelta di Dio di farsi 'carne' rivela il suo desiderio profondo di comunione. Spesso immaginiamo Dio come un'entità perfetta e intoccabile, ma la fede cristiana ci propone un Dio che si lascia toccare, che cammina sulle nostre strade e che respira la nostra stessa aria. La luce che splende nelle tenebre non è una luce abbagliante che annienta, ma una luce accogliente che illumina il senso profondo del vivere. La sfida di questo brano è accettare che Dio abbia scelto di rivelarsi proprio attraverso la fragilità umana. Riconoscere questa presenza significa capire che la nostra vita non è un caso, ma il luogo in cui Dio desidera abitare. Spesso cerchiamo risposte complicate o segni straordinari, mentre la verità di Dio è lì, nell'ordinarietà della vita di Gesù. La grazia che abbiamo ricevuto è proprio questa: il permesso di chiamare Dio 'Padre' e di riconoscerci suoi figli. Non siamo soli nel nostro cammino, poiché Dio si è fatto compagno di viaggio. La fede nasce proprio quando accettiamo di accogliere questa luce, non solo come un'idea, ma come una persona vivente che ci precede e ci sostiene costantemente.",
+    "applicazione": "Cosa significa per noi oggi, nelle nostre giornate frenetiche, accogliere il Verbo fatto carne? Spesso viviamo come se Dio fosse lontano, relegato in uno spazio sacro o in un tempo passato. Tuttavia, il Vangelo ci invita a scoprire la sua presenza proprio nelle trame ordinarie della nostra quotidianità. Possiamo allenarci a vedere la 'grazia' non come qualcosa di eccezionale, ma come la trama nascosta che sostiene il nostro vivere: un incontro imprevisto, la bellezza di un gesto gentile ricevuto o donato, la capacità di perdonare nonostante l'offesa. Accogliere il Verbo significa praticare uno sguardo attento, capace di scorgere il divino nel volto dell'altro, anche quando questo volto appare segnato dalla stanchezza o dal dolore. Significa anche comprendere che, se Dio ha preso la carne, anche la nostra umanità, con i suoi limiti e la sua fatica, è preziosa. Non dobbiamo cercare di essere perfetti per incontrare Dio, ma dobbiamo solo essere veri. Come Maria, che ha ospitato il Verbo, anche noi siamo chiamati a diventare, nelle nostre case e nei nostri uffici, piccoli spazi in cui la luce di Dio può abitare. In un mondo che corre veloce e che spesso ignora il senso profondo delle cose, fermarsi a riconoscere questa presenza è un atto di resistenza spirituale. Non si tratta di aggiungere preghiere alla nostra lista di doveri, ma di cambiare la prospettiva con cui guardiamo gli eventi, certi che Dio è già lì, in attesa di essere incontrato.",
+    "passo": "Oggi, dedica tre minuti di silenzio in un momento della giornata, magari all'inizio o alla fine, per ricordare una cosa bella accaduta. Non cercare significati complessi: scrivi su un foglio o pensa semplicemente a un momento di gratitudine. Ringrazia per quel piccolo segno di luce, riconoscendo in esso la presenza silenziosa di Dio.",
+    "versetto_parafrasi": "Chiunque accoglie Gesù nel proprio cuore riceve da Dio la dignità profonda di essere suo figlio.",
+    "versetto_contesto": "Questi versetti sono collocati nel cuore del prologo giovanneo, subito dopo aver descritto il rifiuto di molti verso la luce di Dio. L'autore sta spiegando che la venuta di Gesù non è stata accolta universalmente, eppure, per chi apre la propria vita a questa presenza, accade un evento rivoluzionario: si passa dall'essere semplici creature all'essere riconosciuti come parte integrante della famiglia divina. È una promessa che non dipende dai meriti personali, dalla discendenza o dai successi, ma esclusivamente dall'accoglienza di Cristo.",
+    "versetto_applicazione": "Questa parola ci ricorda che la nostra appartenenza a Dio è un dono ricevuto e non una conquista personale. Nella società odierna, dove siamo spesso definiti da ciò che facciamo o da quanto produciamo, questa promessa ci restituisce la nostra identità più profonda: siamo figli. Vivere da figli di Dio cambia radicalmente il modo in cui affrontiamo le prove: non siamo più individui isolati che devono difendersi dal mondo, ma persone amate che vivono nella certezza di una protezione divina. Accogliere questo dono significa anche trattare gli altri non come concorrenti o estranei, ma come fratelli e sorelle che condividono la stessa dignità.",
+    "santo_biografia": "La celebrazione del Santissimo Nome di Gesù non si riferisce a un singolo santo vissuto in un'epoca precisa, ma è la venerazione del nome di Colui che è il centro della fede cristiana. Storicamente, il culto al Nome di Gesù si è diffuso nella Chiesa cattolica soprattutto grazie all'impegno di predicatori che, nel corso dei secoli, hanno voluto sottolineare come la salvezza e l'identità del cristiano siano inscindibilmente legate alla persona di Gesù. Già nel Nuovo Testamento, il nome di Gesù è invocato come fonte di guarigione e salvezza. Nel Medioevo, la devozione si consolidò profondamente grazie all'opera di figure come san Bernardino da Siena, che promosse il trigramma IHS, abbreviazione del nome di Gesù in greco. Bernardino percorreva le città italiane predicando con grande fervore e mostrando una tavoletta di legno con questo monogramma, per aiutare i fedeli a focalizzare la loro preghiera su Cristo. Non si trattava di una semplice pratica devozionale, ma di un modo per chiamare i cristiani a una vita coerente e a una pace profonda, superando le divisioni delle fazioni cittadine. Questa devozione non è mai stata una fuga dal mondo, ma un richiamo a vivere nel mondo portando in sé il sigillo dell'amore di Dio. La Chiesa, nel tempo, ha esteso questa memoria a tutta la comunità, fissandone la data per permettere ai fedeli di rinnovare lo stupore davanti a questo Nome, che riassume in sé il mistero dell'eterna alleanza tra Dio e l'umanità. Celebrare questo nome significa riconoscere che in Gesù abbiamo trovato il volto di Dio, una presenza che non giudica ma accompagna, capace di dare senso anche alle situazioni più oscure della nostra esistenza terrena.",
+    "santo_curiosita": "Il monogramma IHS, divenuto celebre grazie alla predicazione di san Bernardino da Siena, non è un acronimo latino come spesso si pensa (Iesus Hominum Salvator), ma deriva dalle prime tre lettere del nome di Gesù scritte in greco: Iota, Eta, Sigma. Bernardino lo fece dipingere su tavolette che venivano esposte al termine delle sue prediche, diventando un simbolo di riconciliazione e pace per le città lacerate dalle lotte tra famiglie. È una delle testimonianze storiche più concrete di come un segno grafico potesse sintetizzare la fede profonda di un popolo intero.",
+    "santo_rubrica_titolo": "Una testimonianza",
+    "santo_rubrica": "Il Nome di Gesù ha rappresentato per secoli un punto di riferimento non solo spirituale, ma sociale. Nel contesto delle turbolente città medievali, l'invocazione di questo nome non serviva a isolare i credenti dal mondo, ma a ricondurli a un senso di fraternità. Il nome diventava un emblema di pace, un richiamo alla responsabilità reciproca tra cittadini, invitando al superamento degli odi familiari e alla ricerca del bene comune. È un esempio concreto di come la spiritualità possa diventare un motore di trasformazione positiva nelle relazioni umane e nella vita pubblica.",
+    "santo_insegnamento": "L'insegnamento legato alla venerazione del Nome di Gesù è un invito alla semplicità e alla centralità. Spesso il nostro cuore è affollato da troppe preoccupazioni, da mille pensieri o da desideri frammentati. Ricordare il nome di Gesù significa riportare ordine e serenità interiore. Non è necessario pronunciare preghiere lunghe o complesse: il solo richiamo, anche silenzioso, del nome di Gesù, può essere una preghiera potente che ci riconnette alla fonte della pace e della verità. È un modo per dire: 'Tu sei qui, con me, anche in questo momento'.",
+    "santo_passo": "Oggi, ogni volta che ti senti sopraffatto dal rumore o dai problemi, ripeti interiormente, con calma, il nome di Gesù. Lascia che quel nome diventi un respiro, un modo per ritrovare il centro della tua giornata e affidare a Lui la tua fatica.",
+    "santo_preghiera": "Gesù, il tuo Nome è il primo respiro della nostra speranza e l'ultimo conforto del nostro cammino. Ti preghiamo, fa' che la memoria del tuo Nome non sia per noi una consuetudine, ma una presenza viva che trasforma il nostro modo di guardare al mondo e ai fratelli.",
+    "preghiera": "Signore Gesù, Verbo fatto carne, grazie perché ti sei fatto vicino, rendendo la nostra umanità degna della tua gloria. Insegnaci ad accoglierti in ogni giorno, a riconoscere la tua luce nelle oscurità della vita e ad agire come tuoi figli, camminando sempre nella grazia e nella verità. Amen."
+  }
+}
